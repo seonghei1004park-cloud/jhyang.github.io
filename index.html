@@ -1,0 +1,1563 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>다시, 나의 일 — 경력단절 여성을 위한 재취업 지원</title>
+<meta name="description" content="과거 경험을 직무 역량으로 번역하고, 직무 미니 체험과 작은 도전을 쌓아 실제 취업까지 이어지는 40~50대 여성 커리어 전환 플랫폼. 가입 없이 브라우저에 저장됩니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e4d3a'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='bold' fill='white' text-anchor='middle' font-family='sans-serif'%3E다%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#fdf3e7; --surface:#fffaf3; --surface2:#fffdf9;
+  --text:#3a2a22; --dim:#7d6353; --border:#ecd9c6;
+  --accent:#c7501f; --accent-dark:#a63f14; --on-accent:#fff;
+  --green:#1e4d3a; --green-deep:#173d2e; --green-soft:#e3efe6;
+  --peach:#fbe3d3; --apricot:#f6cfae; --radius:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; color:var(--text); font-size:17px; line-height:1.6; word-break:keep-all;
+  font-family:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  background:
+    radial-gradient(1100px 620px at 12% -6%, #f9dcc8 0%, transparent 60%),
+    radial-gradient(900px 560px at 96% 4%, #fdeeda 0%, transparent 55%),
+    linear-gradient(180deg,#fdf1e3 0%,#fdf6ec 46%,#fbf0e2 100%);
+  background-attachment:fixed;
+  -webkit-font-smoothing:antialiased;
+}
+button{font:inherit;cursor:pointer}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:var(--accent-dark)}
+:focus-visible{outline:3px solid #e88a4f;outline-offset:2px;border-radius:8px}
+.topbar{position:sticky;top:0;z-index:40;background:rgba(253,243,231,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.topbar-in{max-width:1080px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;background:none;border:0;padding:6px 2px;text-align:left;min-height:44px}
+.brand-mark{width:38px;height:38px;border-radius:12px;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:800;font-size:19px;flex:none}
+.brand-name{font-weight:800;font-size:19px;line-height:1.2}
+.brand-sub{font-size:13px;color:var(--dim);line-height:1.2}
+.topnav{margin-left:auto;display:flex;gap:4px}
+.topnav button{background:none;border:0;border-radius:999px;padding:10px 16px;font-weight:700;color:var(--dim);min-height:44px}
+.topnav button:hover{color:var(--text);background:var(--peach)}
+.topnav button.on{background:var(--green);color:#fff}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px 120px}
+.narrow{max-width:720px;margin:0 auto}
+section{margin-top:44px}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.2;letter-spacing:-.02em;margin:14px 0 0;font-weight:800}
+h2{font-size:clamp(24px,4vw,32px);line-height:1.3;letter-spacing:-.01em;margin:0;font-weight:800}
+h3{font-size:20px;margin:0;font-weight:800}
+.lead{font-size:19px;color:#6d5546;max-width:680px}
+.kicker{font-weight:800;color:var(--green)}
+.accent{color:var(--accent)}
+.dim{color:var(--dim)}
+.small{font-size:15px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:24px}
+.card.green{background:var(--green);border-color:var(--green-deep);color:#fff}
+.card.green .dim{color:#cfe3d6}
+.grid2{display:grid;gap:16px}
+.grid3{display:grid;gap:16px}
+@media(min-width:760px){.grid2{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:repeat(3,1fr)}}
+.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.spacer{flex:1}
+.mt8{margin-top:8px}.mt16{margin-top:16px}.mt24{margin-top:24px}.mt32{margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;border:1px solid transparent;padding:13px 24px;font-weight:800;min-height:50px;text-decoration:none;transition:background .15s,transform .1s}
+.btn:active{transform:scale(.98)}
+.btn.primary{background:var(--accent);color:var(--on-accent)}
+.btn.primary:hover{background:var(--accent-dark)}
+.btn.green{background:var(--green);color:#fff}
+.btn.green:hover{background:var(--green-deep)}
+.btn.ghost{background:var(--surface2);border-color:var(--border);color:var(--text)}
+.btn.ghost:hover{background:var(--peach)}
+.btn.white{background:#fff;color:var(--green)}
+.btn.small-btn{padding:9px 18px;min-height:44px;font-size:16px}
+.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:1.5px solid var(--border);background:var(--surface2);border-radius:999px;padding:11px 18px;font-weight:700;min-height:48px;text-align:left;line-height:1.4}
+.chip:hover{border-color:var(--apricot)}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.tag{display:inline-flex;align-items:center;gap:6px;background:var(--peach);color:#8a3a12;border-radius:999px;padding:6px 14px;font-weight:800;font-size:15px}
+.tag.green{background:var(--green-soft);color:var(--green)}
+.badge{display:inline-flex;align-items:center;border-radius:999px;padding:3px 12px;font-size:14px;font-weight:800;background:var(--peach);color:#8a3a12}
+.badge.done{background:var(--green-soft);color:var(--green)}
+.badge.gray{background:#f1e6da;color:var(--dim)}
+.progress{height:10px;border-radius:999px;background:#f3e2cf;overflow:hidden}
+.progress>i{display:block;height:100%;background:var(--accent);border-radius:999px;transition:width .3s}
+.step-label{font-weight:800;color:var(--dim);font-size:15px}
+.field label{display:block;font-weight:800;margin-bottom:8px}
+.field input[type=text],.field input[type=tel],.field input[type=email],.field textarea,.field select{width:100%;border:1.5px solid var(--border);border-radius:16px;background:var(--surface2);padding:13px 16px;min-height:52px}
+.field textarea{resize:vertical;min-height:96px;line-height:1.6}
+.char-count{text-align:right;font-size:14px;color:var(--dim);margin-top:4px}
+.mission{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap;padding:18px;border:1px solid var(--border);border-radius:20px;background:var(--surface2)}
+.mission+.mission{margin-top:12px}
+.mission .check{flex:none;width:36px;height:36px;border-radius:50%;border:2px solid var(--apricot);background:#fff;display:grid;place-items:center;color:#fff;font-weight:800;padding:0}
+.mission.done .check{background:var(--green);border-color:var(--green)}
+.mission.done .mission-title{color:var(--dim)}
+.mission-title{font-weight:700;line-height:1.45}
+.stamps{display:flex;gap:8px;flex-wrap:wrap}
+.stamp{width:52px;text-align:center}
+.stamp .dot{width:48px;height:48px;margin:0 auto;border-radius:50%;display:grid;place-items:center;border:2px solid var(--border);background:#fff;color:var(--dim);font-weight:800}
+.stamp.done .dot{background:var(--accent);border-color:var(--accent);color:#fff}
+.stamp.frozen .dot{background:var(--green-soft);border-color:var(--green);color:var(--green);border-style:dashed}
+.stamp.today .dot{box-shadow:0 0 0 3px var(--apricot)}
+.stamp .dow{font-size:14px;color:var(--dim);margin-top:5px;font-weight:700}
+.choice{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;border:1.5px solid var(--border);background:var(--surface2);border-radius:18px;padding:16px 18px;min-height:56px;line-height:1.5}
+.choice:hover{border-color:var(--apricot)}
+.choice.on{border-color:var(--accent);background:#fdf0e4;box-shadow:inset 0 0 0 1px var(--accent)}
+.choice .radio{flex:none;width:24px;height:24px;border-radius:50%;border:2px solid var(--apricot);margin-top:2px;display:grid;place-items:center}
+.choice.on .radio{border-color:var(--accent)}
+.choice.on .radio::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.explain{background:var(--green-soft);border-radius:16px;padding:16px 18px;margin-top:12px}
+.explain.wrong{background:#fdeee2}
+.stars{display:flex;gap:6px}
+.stars button{background:none;border:0;font-size:36px;line-height:1;padding:6px;color:#e3cdb4;min-width:48px;min-height:48px}
+.stars button.on{color:var(--accent)}
+.seg{display:flex;background:#f3e2cf;border-radius:999px;padding:5px;gap:4px;flex-wrap:wrap}
+.seg button{flex:1;border:0;background:none;border-radius:999px;padding:11px 14px;font-weight:800;color:var(--dim);min-height:48px;white-space:nowrap}
+.seg button.on{background:#fff;color:var(--text);box-shadow:0 1px 4px rgba(90,50,20,.15)}
+.bar-row{display:grid;grid-template-columns:140px 1fr 44px;gap:12px;align-items:center;margin-top:10px}
+.bar{height:12px;border-radius:999px;background:#f3e2cf;overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--accent);border-radius:999px}
+@media(max-width:560px){.bar-row{grid-template-columns:112px 1fr 40px}}
+.resume-paper{background:#fff;border:1px solid var(--border);border-radius:12px;padding:34px 32px;box-shadow:0 10px 30px rgba(90,50,20,.08)}
+.resume-paper h2{font-size:28px}
+.resume-paper h4{margin:26px 0 8px;font-size:17px;color:var(--green);border-bottom:2px solid var(--green-soft);padding-bottom:6px}
+.resume-paper ul{margin:0;padding-left:20px}
+.resume-paper li{margin:6px 0}
+.toggle-row{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid #f3e2cf}
+.toggle-row:last-child{border-bottom:0}
+.switch{position:relative;flex:none;width:56px;height:36px;border-radius:999px;border:0;background:#e8d5c0;transition:background .15s;padding:0}
+.switch::after{content:"";position:absolute;top:4px;left:4px;width:28px;height:28px;border-radius:50%;background:#fff;transition:left .15s;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.switch.on{background:var(--green)}
+.switch.on::after{left:24px}
+.tabbar{display:none}
+@media(max-width:759px){
+  .topnav{display:none}
+  .brand-sub{display:none}
+  .wrap{padding-bottom:150px}
+  .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;width:100%;max-width:100vw;overflow:hidden;background:rgba(255,250,243,.97);border-top:1px solid var(--border);padding:6px 4px max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  .tabbar button{flex:1 1 0;min-width:0;background:none;border:0;border-radius:14px;padding:7px 2px 5px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:13px;font-weight:800;color:var(--dim);min-height:56px}
+  .tabbar button span{white-space:nowrap}
+  .tabbar button.on{color:var(--accent-dark);background:var(--peach)}
+  .tabbar svg{width:24px;height:24px}
+}
+.toast{position:fixed;left:50%;bottom:110px;transform:translate(-50%,20px);z-index:60;background:var(--green-deep);color:#fff;font-weight:700;border-radius:999px;padding:13px 24px;opacity:0;pointer-events:none;transition:all .25s;max-width:92vw;text-align:center;box-shadow:0 12px 30px rgba(23,61,46,.35)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(min-width:760px){.toast{bottom:36px}}
+.modal-back{position:fixed;inset:0;background:rgba(58,42,34,.5);z-index:70;display:grid;place-items:end center}
+.modal{background:var(--surface);border-radius:26px 26px 0 0;padding:28px 24px calc(28px + env(safe-area-inset-bottom,0px));width:100%;max-width:560px;max-height:88vh;overflow:auto}
+@media(min-width:760px){.modal-back{place-items:center;padding:20px}.modal{border-radius:26px}}
+footer{border-top:1px solid var(--border);margin-top:70px;padding:28px 0 8px;color:var(--dim);font-size:15px}
+@media print{
+  .topbar,.tabbar,.toast,.no-print{display:none!important}
+  body{background:#fff}
+  .wrap{padding:0;max-width:none}
+  .resume-paper{box-shadow:none;border:0;padding:0}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <button class="brand" onclick="go('home')" aria-label="다시, 나의 일 홈으로">
+      <span class="brand-mark" aria-hidden="true">다</span>
+      <span><span class="brand-name">다시, 나의 일</span><br><span class="brand-sub">40~50대 여성을 위한 AI 커리어 전환</span></span>
+    </button>
+    <nav class="topnav" id="topnav" aria-label="주요 메뉴"></nav>
+  </div>
+</header>
+<main class="wrap" id="app"></main>
+<nav class="tabbar" id="tabbar" aria-label="하단 메뉴"></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div id="modal-root"></div>
+<script>
+"use strict";
+/* 다시, 나의 일 — GitHub Pages 정적 버전. 서버 없이 이 브라우저(localStorage)에만 기록이 저장됩니다. */
+
+/* ---------- FR-01 온보딩 ---------- */
+var GAP_PERIODS = ["1년 미만","1~3년","3~5년","5년 이상"];
+var PREV_ROLES = ["사무·행정","영업·CS","마케팅·콘텐츠","교육·보육","디자인·IT","기타"];
+var PREFERRED_WORK = ["재택·원격","시간선택제","풀타임","아직 탐색 중"];
+
+/* ---------- FR-02 경험 질문지 5문항 ---------- */
+var QUESTIONS = [
+ {id:"q1",title:"역할과 운영 경험",question:"최근 가족, 모임, 또는 이전 일터에서 자연스럽게 맡았던 역할은 무엇인가요?",
+  chips:[{id:"Q1_C1",label:"가족·모임의 일정과 할 일을 챙기는 매니저"},{id:"Q1_C2",label:"가계부·회비 등 지출을 꼼꼼히 관리하는 회계"},{id:"Q1_C3",label:"서로 다른 의견을 듣고 조율하는 중재자"},{id:"Q1_C4",label:"공지글이나 후기, 사진·영상을 정리해 올리는 기록가"}],
+  memoPlaceholder:"예: 어린이집 학부모회 총무 1년, 동네 독서모임 운영진 등"},
+ {id:"q2",title:"돌발 상황 및 문제 해결 방식",question:"예상치 못한 문제나 갈등이 생겼을 때, 주로 어떻게 해결하시나요?",
+  chips:[{id:"Q2_C1",label:"상대방 이야기를 먼저 끝까지 듣고 진정시킨다"},{id:"Q2_C2",label:"관련 정보와 후기를 빠르게 검색해 대안을 찾는다"},{id:"Q2_C3",label:"우선순위를 다시 세우고 역할·시간을 재조정한다"},{id:"Q2_C4",label:"원인과 해결 과정을 메모·표로 정리해 재발을 막는다"}],
+  memoPlaceholder:"예: 행사 당일 장소 취소 대처, 배송 오배송 클레임 해결 등"},
+ {id:"q3",title:"정보 탐색 및 정리 강점",question:"정보를 찾거나 무언가를 정리·기획할 때 가장 자신 있는 방식은?",
+  chips:[{id:"Q3_C1",label:"엑셀·메모 앱 등으로 숫자나 목록을 깔끔히 정리"},{id:"Q3_C2",label:"인기 상품·지역 소식 등 유행 정보를 남보다 빨리 파악"},{id:"Q3_C3",label:"복잡한 내용도 핵심만 뽑아 보기 쉽게 요약·글로 작성"},{id:"Q3_C4",label:"여행·행사·소모임의 동선과 계획을 처음부터 끝까지 기획"}],
+  memoPlaceholder:"예: 공동구매 엑셀 정산표 작성, 가족 해외여행 일정표 기획 등"},
+ {id:"q4",title:"소통 스타일과 주변의 평가",question:"주변 사람들과 소통하거나 무언가를 알릴 때 자주 듣는 칭찬은?",
+  chips:[{id:"Q4_C1",label:"“말을 차분하고 친절하게 해서 기분이 좋아져요”"},{id:"Q4_C2",label:"“핵심만 딱 짚어 전달해주니 이해가 빨라요”"},{id:"Q4_C3",label:"“추천해주는 물건이나 장소는 늘 센스 있어요”"},{id:"Q4_C4",label:"“빈틈없이 미리 챙겨줘서 믿고 맡길 수 있어요”"}],
+  memoPlaceholder:"예: 블로그 리뷰 보고 구매했다는 지인 반응, 꼼꼼하다는 팀장님 평가 등"},
+ {id:"q5",title:"몰입과 성취 경험",question:"시간 가는 줄 모르고 몰입하거나 ‘해냈다!’고 뿌듯했던 순간은?",
+  chips:[{id:"Q5_C1",label:"흩어진 자료나 지출 내역이 딱 맞아떨어질 때"},{id:"Q5_C2",label:"내가 쓴 글·후기나 이미지에 사람들이 반응·공감할 때"},{id:"Q5_C3",label:"까다로운 요청이나 민원을 원만히 해결해 감사 인사를 들을 때"},{id:"Q5_C4",label:"직접 아이디어를 내고 준비한 모임·판매가 성공적으로 끝날 때"}],
+  memoPlaceholder:"예: 중고거래·플리마켓 완판, SNS 후기 조회수 1만 돌파 등"}
+];
+
+/* FR-02 룰 기반 역량 도출: 칩마다 주 역량 +2, 보조 역량 +1.
+   태그 점수와 직무 가중치의 내적으로 탐색 제안 직무를 정한다. */
+var TAG_MASTER = [
+ {code:"TAG_SCH",name:"일정·업무관리",matrix:{office:3,marketing:1,cs:1,content:0}},
+ {code:"TAG_NUM",name:"예산·수치관리",matrix:{office:3,marketing:1,cs:0,content:0}},
+ {code:"TAG_DOC",name:"문서·정보정리",matrix:{office:3,marketing:0,cs:2,content:2}},
+ {code:"TAG_COM",name:"커뮤니케이션·조율",matrix:{office:1,marketing:1,cs:3,content:1}},
+ {code:"TAG_CS",name:"공감·문제해결",matrix:{office:0,marketing:0,cs:3,content:1}},
+ {code:"TAG_WRT",name:"글쓰기·콘텐츠표현",matrix:{office:0,marketing:2,cs:1,content:3}},
+ {code:"TAG_TRD",name:"트렌드·시장탐색",matrix:{office:0,marketing:3,cs:0,content:2}},
+ {code:"TAG_PLN",name:"기획·실행추진",matrix:{office:1,marketing:3,cs:1,content:2}}
+];
+var CHIP_RULES = {
+ Q1_C1:{p:"TAG_SCH",s:"TAG_PLN",base:"다수의 일정과 진행 과제를 정리하고 진행 상황을 챙기며 운영한 경험이 있습니다.",memo:"{메모} 역할을 맡아 주요 일정과 세부 과제를 체계적으로 관리·운영했습니다."},
+ Q1_C2:{p:"TAG_NUM",s:"TAG_DOC",base:"예산 편성과 지출 내역 정산을 꼼꼼히 대조하며 관리해 온 경험이 있습니다.",memo:"{메모} 활동을 통해 예산 편성과 지출 내역을 꼼꼼히 대조하며 관리했습니다."},
+ Q1_C3:{p:"TAG_COM",s:"TAG_CS",base:"다양한 입장을 경청하고 합의점을 도출하는 원활한 조율 역량을 갖추고 있습니다.",memo:"{메모} 과정에서 구성원 간 이견을 경청하고 원만한 합의점을 도출했습니다."},
+ Q1_C4:{p:"TAG_WRT",s:"TAG_TRD",base:"활동 내용을 목적에 맞게 글과 이미지로 정리하여 구성원에게 효과적으로 공유했습니다.",memo:"{메모} 관련 공지·후기 콘텐츠를 작성하고 시각 자료를 정리해 공유했습니다."},
+ Q2_C1:{p:"TAG_CS",s:"TAG_COM",base:"돌발 상황에서도 침착하게 상대의 요구를 경청하고 신뢰를 바탕으로 문제를 해결합니다.",memo:"{메모} 상황에서 상대방의 입장을 경청하고 차분한 응대로 문제를 해결했습니다."},
+ Q2_C2:{p:"TAG_TRD",s:"TAG_DOC",base:"신속한 정보 탐색과 비교 분석을 통해 상황에 맞는 대안을 찾습니다.",memo:"{메모} 문제 발생 시 관련 정보를 빠르게 리서치해 실현 가능한 대안을 찾았습니다."},
+ Q2_C3:{p:"TAG_SCH",s:"TAG_PLN",base:"변수 발생 시 업무 우선순위를 다시 세워 일정에 미치는 영향을 줄이려 노력합니다.",memo:"{메모} 당시 급박한 상황에서도 우선순위와 일정을 다시 맞춰 대응했습니다."},
+ Q2_C4:{p:"TAG_DOC",s:"TAG_NUM",base:"문제의 원인과 해결 과정을 문서화하여 같은 문제가 반복되지 않도록 정리합니다.",memo:"{메모} 이슈를 겪은 뒤 원인과 대응 과정을 정리해 재발 방지 기준을 세웠습니다."},
+ Q3_C1:{p:"TAG_DOC",s:"TAG_NUM",base:"디지털 도구를 활용해 복잡한 목록과 수치 데이터를 구조화하는 데 능숙합니다.",memo:"{메모} 등 흩어진 수치와 목록 데이터를 도구로 깔끔하게 구조화해 관리했습니다."},
+ Q3_C2:{p:"TAG_TRD",s:"TAG_PLN",base:"최신 트렌드와 사용자 관심사를 빠르게 포착해 실생활과 업무에 적용하는 감각이 있습니다.",memo:"{메모} 경험을 바탕으로 시장 흐름과 소비자가 반응하는 포인트를 빠르게 파악합니다."},
+ Q3_C3:{p:"TAG_WRT",s:"TAG_DOC",base:"방대한 정보를 독자 눈높이에 맞춰 핵심 위주의 간결한 문서·콘텐츠로 재구성합니다.",memo:"{메모} 내용을 핵심 중심으로 요약해 누구나 쉽게 이해할 수 있는 글로 정리했습니다."},
+ Q3_C4:{p:"TAG_PLN",s:"TAG_SCH",base:"목표 설정부터 세부 실행 일정 수립까지 과정을 주도적으로 기획하고 실행합니다.",memo:"{메모}의 전체 일정과 세부 실행 계획을 직접 설계하고 마무리까지 챙겼습니다."},
+ Q4_C1:{p:"TAG_CS",s:"TAG_COM",base:"공감 어린 태도와 친절한 화법으로 상대방과 긍정적인 신뢰 관계를 형성합니다.",memo:"{메모}처럼 친절하고 안정감 있는 소통 태도로 주변과 좋은 관계를 맺어 왔습니다."},
+ Q4_C2:{p:"TAG_COM",s:"TAG_WRT",base:"불필요한 오해를 줄이고 요점을 명확히 전달하는 효율적인 커뮤니케이션 역량이 강점입니다.",memo:"{메모} 과정에서 핵심 내용을 명료하게 전달해 원활한 소통을 이끌어냈습니다."},
+ Q4_C3:{p:"TAG_TRD",s:"TAG_WRT",base:"대상의 취향과 니즈를 정확히 짚어내어 설득력 있게 제안하는 안목을 갖추고 있습니다.",memo:"{메모} 사례처럼 상대의 니즈에 맞는 포인트와 장점을 매력적으로 제안할 수 있습니다."},
+ Q4_C4:{p:"TAG_SCH",s:"TAG_NUM",base:"미리 점검하고 준비해 맡은 업무를 책임감 있게 챙깁니다.",memo:"{메모}에서처럼 세부 사항을 미리 점검해 차근차근 실행하는 편입니다."},
+ Q5_C1:{p:"TAG_NUM",s:"TAG_DOC",base:"수치 검증 및 자료 정리처럼 꼼꼼함이 필요한 업무에서 성취감을 느낍니다.",memo:"{메모}처럼 수치와 자료를 꼼꼼히 대조해 맞춰내는 업무에 몰입하는 편입니다."},
+ Q5_C2:{p:"TAG_WRT",s:"TAG_TRD",base:"읽는 사람의 공감을 이끌어내는 콘텐츠를 만드는 과정에서 강점을 발휘합니다.",memo:"{메모} 경험을 통해 독자의 공감을 이끌고 반응을 만들어내는 콘텐츠 제작에 강점을 보였습니다."},
+ Q5_C3:{p:"TAG_CS",s:"TAG_COM",base:"까다로운 요청에도 해결책을 찾아내려 노력하며 상대방과 원만히 마무리하려 합니다.",memo:"{메모} 상황에서 끈기 있게 해결책을 제시해 상대방의 만족과 감사를 이끌어냈습니다."},
+ Q5_C4:{p:"TAG_PLN",s:"TAG_SCH",base:"아이디어를 기획에 그치지 않고 실행으로 옮기는 추진력을 갖추고 있습니다.",memo:"{메모}를 직접 기획하고 실행에 옮겨 마무리한 경험이 있습니다."}
+};
+var PREV_ROLE_JOBS = {"사무·행정":["office"],"영업·CS":["cs"],"마케팅·콘텐츠":["marketing","content"],"교육·보육":[],"디자인·IT":["content","marketing"],"기타":[]};
+var REP_JOBS = ["office","marketing","cs","content"];
+
+/* ---------- FR-03 직무 미니 체험 5종 ---------- */
+var TRIAL_JOBS = [
+ {id:"office",title:"경영지원·사무",taskTitle:"비품 구매 내역 정리하기",minutes:10,difficulty:"하",
+  scenario:"팀장님이 “이번 달 비품 구매 내역을 정리해서 보여 주세요”라고 하셨어요. 영수증 12장이 책상 위에 있습니다.",
+  questions:[
+   {question:"가장 먼저 무엇을 하시겠어요?",choices:["날짜·품목·금액·구매처로 칸을 나눠 표부터 만든다","영수증을 순서대로 한 줄씩 글로 적는다","금액이 큰 영수증만 골라 정리한다"],answer:0,
+    explanation:"칸을 먼저 나누면 12장을 한눈에 볼 수 있고 합계도 함수로 금방 낼 수 있어요. 살림 가계부를 정리하던 감각이 그대로 쓰입니다."},
+   {question:"합계가 영수증 총액과 3,000원 차이 납니다. 어떻게 하시겠어요?",choices:["차이가 작으니 그대로 보고한다","한 줄씩 다시 대조해 빠진 영수증이 있는지 확인한다","합계를 영수증 총액에 맞춰 숫자를 고친다"],answer:1,
+    explanation:"숫자를 맞추는 게 아니라 원인을 찾는 게 사무의 기본이에요. 대조 과정에서 빠진 영수증이나 입력 실수를 찾을 수 있습니다."}],
+  subjective:{prompt:"정리가 끝난 뒤 팀장님께 보낼 보고 문장을 한두 줄 써 보세요.",placeholder:"예) 이번 달 비품 구매 12건, 총 184,500원입니다. 표로 정리해 첨부드립니다.",
+   guide:"예시 가이드: 건수·총액·첨부 여부를 한 문장에 담으면 좋아요. “총 몇 건, 얼마, 어디에 정리했는지” 세 가지만 들어가면 충분합니다."},
+  competencies:["꼼꼼한 정리","숫자 감각","문서 작성"],dayTasks:"자료 입력, 영수증·문서 정리, 회의 안내, 간단한 표와 보고서 만들기"},
+ {id:"marketing",title:"온라인 마케팅",taskTitle:"동네 가게 SNS 홍보 글 쓰기",minutes:15,difficulty:"중",
+  scenario:"동네 반찬가게 사장님이 “인스타그램에 신메뉴를 소개하고 싶어요”라고 부탁했어요. 신메뉴는 매일 아침 만드는 나물 반찬 세트입니다.",
+  questions:[
+   {question:"홍보 글 첫 줄에 무엇을 넣는 게 좋을까요?",choices:["가게 주소와 영업시간","“오늘 아침 무친 나물, 저녁 반찬 걱정 끝” 같은 손님 입장의 한마디","사장님의 가게 운영 철학"],answer:1,
+    explanation:"SNS에서는 첫 줄에서 손님의 고민을 건드려야 계속 읽어요. 주소·영업시간은 글 끝이나 프로필에 두는 게 좋습니다."},
+   {question:"글을 올린 뒤 반응을 확인하는 방법으로 알맞은 것은?",choices:["좋아요 수만 본다","저장·댓글·문의가 늘었는지, 실제 방문 손님이 언급하는지 본다","반응이 없으면 바로 글을 지운다"],answer:1,
+    explanation:"좋아요보다 저장과 문의, 실제 방문으로 이어지는지가 중요해요. 반응이 약한 글도 기록해 두면 다음 글의 재료가 됩니다."}],
+  subjective:{prompt:"신메뉴를 소개하는 홍보 문구를 두세 줄 써 보세요.",placeholder:"예) 오늘 아침 무친 나물 세트 나왔어요. 저녁 반찬 고민, 오늘은 쉬세요.",
+   guide:"예시 가이드: ‘누구의 어떤 고민을 덜어주는지’를 먼저 쓰면 좋아요. 가격·주문 방법은 마지막 줄에 짧게 붙이면 됩니다."},
+  competencies:["글쓰기","손님 마음 읽기","SNS 활용"],dayTasks:"SNS 게시물 작성, 사진 촬영·편집, 댓글·문의 응대, 반응 기록"},
+ {id:"cs",title:"CS·고객운영",taskTitle:"화가 난 고객 응대하기",minutes:10,difficulty:"하",
+  scenario:"고객이 “신청한 지 일주일이 지났는데 아직 연락이 없어요”라며 화가 나 있어요. 신청 내역은 전산에서 확인할 수 있습니다.",
+  questions:[
+   {question:"가장 먼저 어떻게 하시겠어요?",choices:["불편을 사과하고 신청 내역부터 확인한다","담당 부서가 아니라며 다른 번호를 안내한다","조금만 더 기다려 달라고 부탁한다"],answer:0,
+    explanation:"먼저 마음을 받아 주고, 내역을 확인해 정확한 답을 드리는 순서가 상담의 기본이에요."},
+   {question:"확인해 보니 처리가 늦어진 게 맞습니다. 마무리는 어떻게 할까요?",choices:["언제까지 연락드리겠다고 약속하고 상담 기록을 남긴다","담당자에게 전해 두겠다고만 말한다","고객이 다시 전화하면 그때 처리한다"],answer:0,
+    explanation:"구체적인 약속과 기록이 있어야 다음 상담자가 이어받을 수 있고, 고객도 안심합니다."}],
+  subjective:{prompt:"고객에게 건넬 첫 응대 문장을 써 보세요.",placeholder:"예) 오래 기다리시게 해서 죄송합니다. 신청 내역부터 바로 확인해 드릴게요.",
+   guide:"예시 가이드: 사과 → 확인 행동 → 소요 시간 안내 순서로 말하면 좋아요. 변명보다 ‘지금 무엇을 하겠다’가 먼저입니다."},
+  competencies:["경청과 공감","차분한 대응","정확한 안내"],dayTasks:"전화·방문 상담, 신청 접수 확인, 안내와 상담 기록 남기기"},
+ {id:"content",title:"콘텐츠 에디터",taskTitle:"안내문을 읽기 쉽게 다듬기",minutes:15,difficulty:"중",
+  scenario:"복지관에서 어르신 대상 스마트폰 교육 안내문을 만들었는데, 문장이 길고 어려워 문의 전화가 계속 옵니다. 안내문을 다듬는 일을 맡았어요.",
+  questions:[
+   {question:"가장 먼저 고칠 부분은?",choices:["제목을 멋진 문구로 바꾼다","언제·어디서·무엇을·어떻게 신청하는지를 앞부분에 짧게 정리한다","글자 크기를 키운다"],answer:1,
+    explanation:"읽는 사람이 가장 궁금한 정보(일시·장소·신청 방법)가 앞에 있어야 해요. 글자 크기도 중요하지만 순서가 먼저입니다."},
+   {question:"“수강을 희망하시는 분께서는 사전 신청을 완료해 주시기 바랍니다”를 다듬으면?",choices:["“듣고 싶으신 분은 미리 신청해 주세요”","“수강 희망자는 사전 신청을 완료하시기 바랍니다”","그대로 둔다"],answer:0,
+    explanation:"쉬운 말로 바꾸면 문의 전화가 줄어요. 콘텐츠 에디터의 핵심은 어려운 말을 읽는 사람 눈높이로 바꾸는 일입니다."}],
+  subjective:{prompt:"스마트폰 교육 안내문의 제목과 첫 문장을 써 보세요.",placeholder:"예) 스마트폰 기초 교육 안내 — 사진 보내기부터 천천히 배워요.",
+   guide:"예시 가이드: 제목에 대상과 내용을, 첫 문장에 ‘무엇을 할 수 있게 되는지’를 넣으면 좋아요. 겁먹지 않게 ‘천천히, 함께’ 같은 말도 도움이 됩니다."},
+  competencies:["쉬운 글쓰기","읽는 사람 눈높이","정보 정리"],dayTasks:"안내문·소식지 작성, 원고 다듬기, 사진 고르기, 게시 일정 관리"},
+ {id:"education",title:"교육운영 지원",taskTitle:"교육 일정표와 안내 준비하기",minutes:10,difficulty:"하",
+  scenario:"다음 주에 수강생 20명이 오는 교육이 열려요. 강의실 예약, 강사님 연락, 출석부 준비가 필요합니다.",
+  questions:[
+   {question:"가장 먼저 무엇을 하시겠어요?",choices:["날짜·시간·장소·담당자를 한 표로 정리한다","수강생 20명에게 먼저 전화로 안내한다","출석부부터 인쇄해 둔다"],answer:0,
+    explanation:"한 표로 정리해 두면 빠진 준비가 한눈에 보이고 안내도 쉬워요. 자녀 일정과 가족 행사를 챙기던 조율 능력이 강점이 됩니다."},
+   {question:"교육 전날 강사님이 30분 늦는다고 연락했어요. 어떻게 하시겠어요?",choices:["수강생에게 문자와 전화로 변경 시간을 안내하고 시작 시간을 조정한다","당일 현장에서 설명한다","교육을 취소한다"],answer:0,
+    explanation:"미리 알리면 수강생이 헛걸음하지 않아요. 변경 안내를 빠르게 보내는 것이 교육운영의 중요한 일입니다."}],
+  subjective:{prompt:"수강생에게 보낼 교육 안내 문자 문구를 써 보세요.",placeholder:"예) 안녕하세요. 내일 오전 10시, 2층 강의실에서 교육이 시작됩니다. 필기도구를 챙겨 주세요.",
+   guide:"예시 가이드: 일시·장소·준비물을 한눈에 들어오게 쓰면 좋아요. 문의 전화번호를 마지막에 붙이면 더 좋습니다."},
+  competencies:["일정 조율","안내와 소통","준비성"],dayTasks:"교육 일정표 작성, 수강생 안내, 출석·자료 준비, 강사 일정 조율"}
+];
+function jobTitle(id){var j=TRIAL_JOBS.filter(function(x){return x.id===id;})[0];return j?j.title:"탐색 제안 직무";}
+
+/* ---------- FR-04 작은 도전 미션 풀 (행동 검증형 + 직접 체크형) ---------- */
+var MISSION_POOL = [
+ {id:"m-profile",title:"내 프로필 3가지 정하기 (공백 기간·이전 경험·희망 근무)",minutes:3,page:"onboarding",cta:"프로필 정하기",verification:"action"},
+ {id:"m-experience",title:"경험 질문지 5문항에 답하고 내 역량 태그 확인하기",minutes:5,page:"experience",cta:"경험 기록하기",verification:"action"},
+ {id:"m-trial",title:"탐색 제안 직무 미니 체험 1개 해 보기",minutes:10,page:"trials",cta:"직무 체험하기",verification:"action"},
+ {id:"m-bookmark",title:"관심 채용·교육 검색 안내 1개 북마크하기",minutes:5,page:"jobs",cta:"링크 보러 가기",verification:"action"},
+ {id:"m-sentence",title:"강점 문장 1줄 다듬거나 사실 확인하기",minutes:10,page:"result",cta:"문장 다듬기",verification:"action"},
+ {id:"m-resume",title:"간이 이력서 복사하거나 파일로 저장하기",minutes:5,page:"career",cta:"이력서 내보내기",verification:"action"},
+ {id:"m-excel",title:"엑셀로 이번 주 장보기 표 만들어 보기",minutes:15,page:"challenge",cta:"7일 도전 보기",verification:"manual"},
+ {id:"m-mail",title:"가상의 회의 안내 메일 한 통 써 보기",minutes:15,page:"challenge",cta:"7일 도전 보기",verification:"manual"},
+ {id:"m-search",title:"고용24에서 관심 직무 공고 3개만 훑어보기",minutes:10,page:"jobs",cta:"공고 보러 가기",verification:"action"},
+ {id:"m-edu",title:"내일배움카드로 들을 수 있는 교육 1개 찾아보기",minutes:10,page:"jobs",cta:"교육 보러 가기",verification:"action"},
+ {id:"m-trial2",title:"아직 안 해 본 직무 체험 1개 골라 보기",minutes:10,page:"trials",cta:"직무 체험하기",verification:"action"},
+ {id:"m-loop",title:"30일 루프 다음 과제 1개 해 보기",minutes:15,page:"challenge",cta:"30일 루프 보기",verification:"manual"},
+ {id:"m-tracker",title:"지원·수강 상태 1개 업데이트하기",minutes:3,page:"jobs",cta:"상태 업데이트하기",verification:"action"}
+];
+var CHALLENGE7 = [
+ {day:1,title:"나의 경험 3가지 적어 보기",minutes:10,output:"경험 목록"},
+ {day:2,title:"엑셀로 이번 주 장보기 표 만들기",minutes:15,output:"엑셀 표 파일"},
+ {day:3,title:"합계·평균 함수 써 보기",minutes:15,output:"함수 실습 파일"},
+ {day:4,title:"가상의 회의 안내 메일 써 보기",minutes:20,output:"업무 메일 샘플"},
+ {day:5,title:"한글 문서로 공문 양식 따라 만들기",minutes:20,output:"문서 작성 샘플"},
+ {day:6,title:"경력기술서 문장 3개 다듬기",minutes:15,output:"경력기술서 초안"},
+ {day:7,title:"관심 채용공고 1개 골라 저장하기",minutes:10,output:"지원 목표 공고"}
+];
+var LOOP_WEEKS = [
+ {week:1,title:"결과물 다듬기",desc:"쌓인 역량과 문장을 이력서로 쓸 수 있게 정리해요."},
+ {week:2,title:"직무 깊이 탐색",desc:"체험한 직무 중 마음이 가는 쪽을 더 알아봐요."},
+ {week:3,title:"지원 준비",desc:"공고 읽는 법과 지원 서류를 준비해요."},
+ {week:4,title:"실제 지원과 점검",desc:"지원해 보고, 결과를 기록하며 다음을 정해요."}
+];
+var LOOP30 = [
+ "경험 문장 중 사실과 맞는 것 확인해 이력서에 넣기","경험 질문지의 다른 문항 메모를 더 구체적으로 적어 보기",
+ "역량 태그 4개 중 가장 자신 있는 것 골라 근거 적기","한 줄 자기소개 다듬어 저장하기",
+ "간이 이력서 미리보기 읽고 어색한 곳 고치기","엑셀 표 하나 만들어 파일로 저장해 보기","이번 주 쌓인 결과물 목록 확인하기",
+ "아직 안 해 본 직무 체험 1개 해 보기","체험 흥미도 비교해 마음이 가는 직무 2개 고르기","고른 직무의 하루 업무를 검색해 적어 보기",
+ "고용24에서 관심 직무 공고 3개 읽고 조건 비교하기","내일배움카드 교육과정 1개 찾아 북마크하기","여성경력온센터 상담 신청 방법 확인하기",
+ "이번 주 배운 것 한 줄로 기록하기","지원하고 싶은 공고 1개 골라 자격 요건 적어 보기","이력서 문장을 그 공고에 맞게 한 줄 고치기",
+ "자기소개 3줄 버전 써 보기","증명사진·자격증 등 서류 목록 점검하기","면접에서 말할 경험 이야기 1개 골라 말해 보기",
+ "이력서를 파일로 저장해 백업해 두기","지원 전 마지막 점검: 연락처·이메일 확인하기","관심 공고 1곳에 실제로 지원해 보기",
+ "지원한 곳과 날짜를 기록해 두기","다른 공고 2개 더 읽고 북마크하기","부족하다고 느낀 역량 1개 골라 교육 찾아보기",
+ "직무 체험 다시 해 보고 처음과 비교하기","경험 질문지 다시 답해 역량 변화 확인하기","이력서 최신본으로 다시 저장하기",
+ "다음 달 목표 1가지 정하기","30일 동안 쌓인 결과물 돌아보기"
+];
+
+/* ---------- FR-06 채용·교육 공식 링크 ----------
+   공고는 매일 바뀌므로 가짜 공고를 만들지 않고 공식 사이트 검색 안내로 연결한다.
+   조건·마감일은 개별 공고에서 확인해야 한다. checkedAt은 링크 확인일. */
+var OPPORTUNITIES = [
+ {id:"work24-jobs",type:"job",org:"고용24 (고용노동부)",title:"일자리 찾기 — 지역·직종별 채용정보 검색",category:"all",tags:["재택·유연근무","시간제","경력무관"],
+  summary:"워크넷이 통합된 고용24에서 최신 채용공고를 지역·직종·근무 형태 조건으로 검색할 수 있어요.",
+  how:"채용정보 > 일자리 찾기에서 희망 지역과 직종, 시간제·유연근무 조건을 골라 검색하세요.",url:"https://www.work24.go.kr",checkedAt:"2026-12-17"},
+ {id:"saeil-jobs",type:"job",org:"여성경력온센터 (구 여성새로일하기센터)",title:"경력보유여성 취업상담·취업알선 신청",category:"all",tags:["시간제","경력무관"],
+  summary:"취업을 희망하는 경력보유여성을 위한 원스톱 취업지원. 가까운 센터에서 상담부터 취업알선, 인턴 연계까지 받을 수 있어요.",
+  how:"홈페이지에서 가까운 센터를 찾고 구직 등록과 직업상담을 신청하세요.",url:"https://saeil.mogef.go.kr/",checkedAt:"2026-12-17"},
+ {id:"50plus-jobs",type:"job",org:"서울시50플러스 일자리몽땅",title:"중장년 채용공고·경력인재지원·가치동행일자리",category:"all",tags:["시간제","경력무관"],
+  summary:"서울시 중장년을 위한 민간 채용공고와 경력인재지원, 가치동행일자리 모집을 확인할 수 있어요.",
+  how:"일자리몽땅에서 채용공고와 모집 중인 사업을 확인하고 신청하세요. 사업마다 연령·거주 조건이 다릅니다.",url:"https://www.50plus.or.kr",checkedAt:"2026-12-17"},
+ {id:"work24-office",type:"job",org:"고용24 (고용노동부)",title:"‘경영지원·사무’ 공고 검색해 보기",category:"office",tags:["시간제","경력무관"],
+  summary:"고용24 일자리 찾기에서 직종을 경영지원·사무로 고르고, 경력무관·시간제 조건을 더해 검색해 보세요.",
+  how:"검색어로 ‘사무보조’, ‘경영지원’, ‘총무’를 넣어 보면 진입 장벽이 낮은 공고를 찾기 쉬워요.",url:"https://www.work24.go.kr",checkedAt:"2026-12-17"},
+ {id:"work24-cs",type:"job",org:"고용24 (고용노동부)",title:"‘고객상담·CS’ 공고 검색해 보기",category:"cs",tags:["재택·유연근무","시간제","경력무관"],
+  summary:"고용24에서 ‘고객상담’, ‘콜센터’, ‘안내’ 검색어로 재택·시간제 공고를 찾아보세요.",
+  how:"재택 근무 가능 여부와 근무 시간대를 공고에서 꼭 확인하세요.",url:"https://www.work24.go.kr",checkedAt:"2026-12-17"},
+ {id:"work24-marketing",type:"job",org:"고용24 (고용노동부)",title:"‘온라인 마케팅·SNS’ 공고 검색해 보기",category:"marketing",tags:["재택·유연근무","경력무관"],
+  summary:"고용24에서 ‘SNS 마케팅’, ‘온라인 홍보’ 검색어로 공고를 찾아보세요.",
+  how:"포트폴리오로 SNS 운영 경험을 보여주면 도움이 됩니다.",url:"https://www.work24.go.kr",checkedAt:"2026-12-17"},
+ {id:"work24-content",type:"job",org:"고용24 (고용노동부)",title:"‘콘텐츠·에디터’ 공고 검색해 보기",category:"content",tags:["재택·유연근무","경력무관"],
+  summary:"고용24에서 ‘콘텐츠 에디터’, ‘블로그 운영’ 검색어로 공고를 찾아보세요.",
+  how:"글쓰기 샘플을 미리 준비해 두면 지원이 쉬워요.",url:"https://www.work24.go.kr",checkedAt:"2026-12-17"},
+ {id:"work24-edu",type:"edu",org:"고용24 (고용노동부)",title:"국민내일배움카드 훈련과정 검색·신청",category:"all",tags:["재택·유연근무","경력무관"],
+  summary:"국민내일배움카드로 들을 수 있는 직업훈련 과정을 지역·직종·원격 여부로 검색하고 신청할 수 있어요.",
+  how:"직업능력개발 > 훈련 찾기·신청에서 관심 직종과 지역을 골라 검색하세요. 내일배움카드 발급이 먼저 필요합니다.",url:"https://www.work24.go.kr",checkedAt:"2026-12-17"},
+ {id:"saeil-edu",type:"edu",org:"여성경력온센터 (구 여성새로일하기센터)",title:"직업교육훈련 과정 안내",category:"all",tags:["경력무관"],
+  summary:"센터별 직업교육훈련 과정을 안내합니다. 과정과 지원 조건은 센터 안내에서 확인하세요.",
+  how:"홈페이지에서 가까운 센터의 교육과정을 확인하고 신청하세요.",url:"https://saeil.mogef.go.kr/",checkedAt:"2026-12-17"},
+ {id:"50plus-edu",type:"edu",org:"서울시50플러스 일자리몽땅",title:"중장년 취업훈련·직업교육 신청",category:"all",tags:["시간제","경력무관"],
+  summary:"서울시50플러스 캠퍼스에서 중장년 취업훈련과 직업교육 과정을 신청할 수 있어요.",
+  how:"일자리몽땅에서 모집 중인 취업훈련·교육 과정을 확인하세요. 과정마다 연령 조건이 다릅니다.",url:"https://www.50plus.or.kr",checkedAt:"2026-12-17"}
+];
+var TRACKING_STATUSES = ["bookmarked","clicked","applied","in_progress","completed","dismissed"];
+function statusLabel(status,type){
+ var labels={bookmarked:"관심",clicked:"링크 확인",applied:type==="job"?"지원 완료":"신청 완료",
+  in_progress:type==="job"?"면접 진행":"수강 중",completed:type==="job"?"최종 합격":"수료 완료",dismissed:"보류·종료"};
+ return labels[status]||status;
+}
+var MISMATCH_REASONS = ["근무시간","거리·재택","자격요건","직무 불일치"];
+
+/* ---------- 상태 저장 (브라우저 localStorage) ---------- */
+var STORAGE_KEY = "dasi-nayi-il-v1";
+function defaultState(){
+ return {
+  profile:{gap:"",prevRoles:[],workTypes:[],done:false},
+  experience:{answers:QUESTIONS.map(function(){return {chips:[],memo:""};}),submitted:false,tags:[],tagScores:[],jobScores:[],recommendedJob:null,secondJob:null,sentences:[]},
+  trials:{}, missions:[], challenge:[], loop:[], loopStartedAt:null,
+  bookmarks:[], tracking:[],
+  resume:{name:"",phone:"",email:"",intro:"",toggles:{contact:true,tags:true,sentences:true,trials:true,intro:true}}
+ };
+}
+var S = loadState();
+function loadState(){
+ try{
+  var raw = localStorage.getItem(STORAGE_KEY);
+  if(!raw) return defaultState();
+  var parsed = JSON.parse(raw);
+  var base = defaultState();
+  for(var k in base){ if(parsed[k]!==undefined) base[k]=parsed[k]; }
+  return base;
+ }catch(e){ return defaultState(); }
+}
+function save(){
+ try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(S)); }catch(e){}
+}
+
+/* ---------- 날짜·스트릭 ---------- */
+function todayKst(){
+ return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Seoul",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+}
+function dateOffset(base,offset){
+ var d=new Date(base+"T00:00:00Z"); d.setUTCDate(d.getUTCDate()+offset);
+ return d.toISOString().slice(0,10);
+}
+function computeStreak(){
+ var today=todayKst();
+ var doneDates={};
+ S.missions.forEach(function(m){ if(m.completed) doneDates[m.date]=true; });
+ var weekday=["일","월","화","수","목","금","토"];
+ var days=[];
+ for(var i=0;i<7;i++){
+  var date=dateOffset(today,i-6);
+  days.push({date:date,label:weekday[new Date(date+"T00:00:00Z").getUTCDay()],done:!!doneDates[date],frozen:false,isToday:date===today});
+ }
+ var freezeUsed=false;
+ if(days.some(function(d){return d.done;})){
+  for(var j=days.length-2;j>=0;j--){
+   var hasBefore=days.slice(0,j).some(function(d){return d.done;});
+   var hasAfter=days.slice(j+1).some(function(d){return d.done;});
+   if(!days[j].done&&hasBefore&&hasAfter){days[j].frozen=true;freezeUsed=true;break;}
+  }
+ }
+ var streak=0,freezeLeft=1;
+ var cursor=doneDates[today]?today:dateOffset(today,-1);
+ for(var k=0;k<60;k++){
+  if(doneDates[cursor]) streak++;
+  else if(freezeLeft>0&&streak>0) freezeLeft--;
+  else break;
+  cursor=dateOffset(cursor,-1);
+ }
+ return {days:days,streak:streak,freezeUsed:freezeUsed};
+}
+
+/* ---------- 오늘의 작은 도전 배정 ---------- */
+function completedTrialCount(){
+ return TRIAL_JOBS.filter(function(j){return S.trials[j.id]&&S.trials[j.id].status==="completed";}).length;
+}
+function pickDailyMissions(){
+ var date=todayKst(), priority=[];
+ if(!S.profile.done) priority.push("m-profile");
+ if(!S.experience.submitted) priority.push("m-experience");
+ var rec=S.experience.recommendedJob;
+ if(rec&&!(S.trials[rec]&&S.trials[rec].status==="completed")) priority.push("m-trial");
+ else if(completedTrialCount()<TRIAL_JOBS.length) priority.push("m-trial2");
+ if(S.bookmarks.length===0) priority.push("m-bookmark");
+ if(S.experience.submitted) priority.push("m-sentence");
+ if(completedTrialCount()===TRIAL_JOBS.length) priority.push("m-resume");
+ if(S.loopStartedAt&&S.loop.length<30) priority.push("m-loop");
+ if(S.tracking.length>0) priority.push("m-tracker");
+ var picked=[];
+ priority.forEach(function(id){
+  var m=MISSION_POOL.filter(function(x){return x.id===id;})[0];
+  if(m&&picked.indexOf(m)<0&&picked.length<3) picked.push(m);
+ });
+ var seed=0; for(var i=0;i<date.length;i++) seed+=date.charCodeAt(i);
+ var idx=seed%MISSION_POOL.length;
+ while(picked.length<3){
+  var m2=MISSION_POOL[idx%MISSION_POOL.length];
+  if(picked.indexOf(m2)<0) picked.push(m2);
+  idx++;
+ }
+ var actionCount=picked.filter(function(m){return m.verification==="action";}).length;
+ if(actionCount<2){
+  var reps=MISSION_POOL.filter(function(m){return m.verification==="action"&&picked.indexOf(m)<0;});
+  for(var j=picked.length-1;j>=0&&reps.length;j--){
+   if(picked.filter(function(m){return m.verification==="action";}).length>=2) break;
+   if(picked[j].verification==="manual") picked[j]=reps.shift();
+  }
+ }
+ return picked;
+}
+function missionLog(id){
+ var today=todayKst();
+ return S.missions.filter(function(m){return m.id===id&&m.date===today;})[0]||null;
+}
+function completeMission(id,by){
+ var today=todayKst();
+ var todays=pickDailyMissions().map(function(m){return m.id;});
+ if(todays.indexOf(id)<0) return false;
+ var log=missionLog(id);
+ if(log&&log.completed) return false;
+ if(log){log.completed=true;log.by=by;log.completedAt=new Date().toISOString();}
+ else S.missions.push({id:id,date:today,completed:true,by:by,completedAt:new Date().toISOString()});
+ save();
+ return true;
+}
+function autoComplete(ids){
+ var done=false;
+ ids.forEach(function(id){ if(completeMission(id,"action")) done=true; });
+ if(done) toast("오늘의 작은 도전 1개를 완료했어요.");
+}
+
+/* ---------- FR-02 역량 도출 ---------- */
+function deriveExperience(){
+ var answers=S.experience.answers;
+ var tagScore={},primaryCount={},q5Primary={},q1Primary={},candidates=[];
+ TAG_MASTER.forEach(function(t){tagScore[t.code]=0;});
+ answers.forEach(function(answer,qi){
+  var memo=(answer.memo||"").trim();
+  answer.chips.forEach(function(chipId){
+   var rule=CHIP_RULES[chipId]; if(!rule) return;
+   tagScore[rule.p]+=2; tagScore[rule.s]+=1;
+   primaryCount[rule.p]=(primaryCount[rule.p]||0)+1;
+   if(qi===4) q5Primary[rule.p]=true;
+   if(qi===0) q1Primary[rule.p]=true;
+   candidates.push({chipId:chipId,questionIndex:qi,primary:rule.p,hasMemo:memo.length>0,
+    text:memo?rule.memo.split("{메모}").join(memo):rule.base});
+  });
+ });
+ var sortedTags=TAG_MASTER.map(function(tag,index){
+   return {code:tag.code,name:tag.name,index:index,score:tagScore[tag.code]};
+  }).filter(function(t){return t.score>0;}).sort(function(a,b){
+   return b.score-a.score
+    || (q5Primary[b.code]?1:0)-(q5Primary[a.code]?1:0)
+    || (q1Primary[b.code]?1:0)-(q1Primary[a.code]?1:0)
+    || (primaryCount[b.code]||0)-(primaryCount[a.code]||0)
+    || a.index-b.index;
+  });
+ var prevJobs={};
+ (S.profile.prevRoles||[]).forEach(function(role){
+  (PREV_ROLE_JOBS[role]||[]).forEach(function(j){prevJobs[j]=true;});
+ });
+ function rawJobScore(job){
+  return TAG_MASTER.reduce(function(sum,tag){return sum+tagScore[tag.code]*tag.matrix[job];},0);
+ }
+ function q5Weight(job){
+  return (answers[4]?answers[4].chips:[]).reduce(function(sum,chipId){
+   var rule=CHIP_RULES[chipId]; if(!rule) return sum;
+   var p=TAG_MASTER.filter(function(t){return t.code===rule.p;})[0];
+   var s=TAG_MASTER.filter(function(t){return t.code===rule.s;})[0];
+   return sum+2*(p?p.matrix[job]:0)+(s?s.matrix[job]:0);
+  },0);
+ }
+ var ranked=REP_JOBS.map(function(job,index){
+   return {job:job,index:index,score:rawJobScore(job),bonus:prevJobs[job]?0.5:0,q5:q5Weight(job)};
+  }).sort(function(a,b){
+   return (b.score+b.bonus)-(a.score+a.bonus) || b.q5-a.q5 || a.index-b.index;
+  });
+ var selected=[];
+ function tryAdd(c){ if(selected.length<3&&selected.indexOf(c)<0) selected.push(c); }
+ candidates.forEach(function(c){ if(c.hasMemo) tryAdd(c); });
+ sortedTags.slice(0,3).forEach(function(tag){
+  if(selected.length>=3) return;
+  if(selected.some(function(c){return c.primary===tag.code;})) return;
+  var used={}; selected.forEach(function(c){used[c.questionIndex]=true;});
+  var cand=candidates.filter(function(c){return c.primary===tag.code&&!used[c.questionIndex];})[0];
+  if(cand) tryAdd(cand);
+ });
+ if(selected.length<3){
+  var rank={}; sortedTags.forEach(function(t,i){rank[t.code]=i;});
+  var rest=candidates.filter(function(c){return selected.indexOf(c)<0;})
+   .sort(function(a,b){return (rank[a.primary]||99)-(rank[b.primary]||99)||a.questionIndex-b.questionIndex;});
+  rest.forEach(function(c){
+   var used={}; selected.forEach(function(x){used[x.questionIndex]=true;});
+   if(!used[c.questionIndex]) tryAdd(c);
+  });
+  rest.forEach(tryAdd);
+ }
+ var selectedIds={}; selected.forEach(function(c){selectedIds[c.chipId]=true;});
+ return {
+  tags:sortedTags.slice(0,4).map(function(t){return t.name;}),
+  tagScores:sortedTags.map(function(t){return {tag:t.name,score:t.score};}),
+  jobScores:REP_JOBS.map(function(job){return {jobId:job,score:rawJobScore(job)};}),
+  recommendedJob:ranked[0].job, secondJob:ranked[1].job,
+  sentences:candidates.map(function(c){
+   return {chipId:c.chipId,questionIndex:c.questionIndex,text:c.text,included:!!selectedIds[c.chipId],confirmed:false};
+  })
+ };
+}
+
+/* ---------- 공용 헬퍼 ---------- */
+function esc(s){
+ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+  .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+}
+var toastTimer=null;
+function toast(msg){
+ var el=document.getElementById("toast");
+ el.textContent=msg; el.classList.add("show");
+ clearTimeout(toastTimer);
+ toastTimer=setTimeout(function(){el.classList.remove("show");},2800);
+}
+function icon(name){
+ var paths={
+  home:'<path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',
+  compass:'<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
+  flame:'<path d="M12 3c1 3-2 4.5-2 7a2.5 2.5 0 0 0 5 0c0-1-.5-1.8-1-2.5 2 1.2 3.5 3.4 3.5 6A5.5 5.5 0 0 1 12 19a5.5 5.5 0 0 1-5.5-5.5C6.5 8 10 6 12 3z"/>',
+  folder:'<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
+  briefcase:'<rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v2M3 13h18"/>',
+  arrow:'<path d="M4 12h15m-6-7 7 7-7 7"/>',
+  check:'<path d="m4 12.5 5 5L20 6.5"/>',
+  external:'<path d="M14 4h6v6M20 4 11 13M9 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/>',
+  bookmark:'<path d="M6 3h12v18l-6-4.5L6 21z"/>'
+ };
+ return '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(paths[name]||"")+"</svg>";
+}
+
+/* ---------- 화면 전환 ---------- */
+var NAV = [
+ {page:"home",label:"홈",icon:"home"},
+ {page:"trials",label:"직무 체험",icon:"compass"},
+ {page:"challenge",label:"작은 도전",icon:"flame"},
+ {page:"career",label:"내 커리어",icon:"folder"},
+ {page:"jobs",label:"채용·교육",icon:"briefcase"}
+];
+var view = {page:"home",onboardingStep:0,questionIndex:0,trialId:null,jobsTab:"job",jobsFilter:"all",showAllLoop:false};
+function go(page,opts){
+ view.page=page;
+ if(opts) for(var k in opts) view[k]=opts[k];
+ render();
+ window.scrollTo({top:0,behavior:"instant"});
+}
+function renderNav(){
+ var active=view.page;
+ if(["onboarding","experience","result"].indexOf(active)>=0) active="home";
+ if(active==="trial-detail") active="trials";
+ document.getElementById("topnav").innerHTML=NAV.map(function(n){
+  return '<button class="'+(active===n.page?"on":"")+'" onclick="go(\''+n.page+'\')">'+n.label+"</button>";
+ }).join("");
+ document.getElementById("tabbar").innerHTML=NAV.map(function(n){
+  return '<button class="'+(active===n.page?"on":"")+'" onclick="go(\''+n.page+'\')" aria-label="'+n.label+'">'+icon(n.icon)+"<span>"+n.label+"</span></button>";
+ }).join("");
+}
+function render(){
+ renderNav();
+ var app=document.getElementById("app");
+ var pages={home:viewHome,onboarding:viewOnboarding,experience:viewExperience,result:viewResult,
+  trials:viewTrials,"trial-detail":viewTrialDetail,challenge:viewChallenge,career:viewCareer,jobs:viewJobs};
+ app.innerHTML=(pages[view.page]||viewHome)();
+}
+function footerHtml(){
+ return '<footer><p><strong>다시, 나의 일</strong> · 입력한 내용은 이 브라우저에만 저장돼요. 다른 기기에서는 보이지 않으니, 중요한 기록은 내 커리어에서 파일로 내려받아 보관하세요.</p>'
+  +'<p>채용·교육 안내는 고용24, 여성경력온센터, 서울시50플러스 등 공식 사이트로 연결됩니다. 개별 공고의 조건과 마감일은 원본에서 확인해 주세요.</p></footer>';
+}
+function missionListHtml(missions){
+ return missions.map(function(m){
+  var log=missionLog(m.id);
+  var done=!!(log&&log.completed);
+  var actionBtn = done ? '<span class="badge done">완료</span>'
+   : m.verification==="manual"
+     ? '<button class="btn ghost small-btn" onclick="manualMission(\''+m.id+'\')">했어요, 체크하기</button>'
+     : '<button class="btn primary small-btn" onclick="go(\''+m.page+'\')">'+esc(m.cta)+" "+icon("arrow")+"</button>";
+  return '<div class="mission'+(done?" done":"")+'">'
+   +'<button class="check" aria-label="'+(done?"완료됨":"미완료")+'" '+(done?"disabled":"")+' onclick="missionCheckTap(\''+m.id+'\')">'+(done?icon("check"):"")+"</button>"
+   +'<div style="flex:1;min-width:200px"><div class="mission-title">'+esc(m.title)+"</div>"
+   +'<div class="dim small mt8">약 '+m.minutes+"분 · "+(m.verification==="action"?"실제로 해 보면 자동으로 완료돼요":"직접 체크하는 도전이에요")+"</div></div>"
+   +actionBtn+"</div>";
+ }).join("");
+}
+function missionCheckTap(id){
+ var m=MISSION_POOL.filter(function(x){return x.id===id;})[0];
+ if(!m) return;
+ if(m.verification==="manual") manualMission(id);
+ else go(m.page);
+}
+function manualMission(id){
+ if(completeMission(id,"manual")){ toast("오늘의 작은 도전 1개를 완료했어요."); render(); }
+}
+function streakHtml(){
+ var st=computeStreak();
+ var stamps=st.days.map(function(d){
+  var cls="stamp"+(d.done?" done":d.frozen?" frozen":"")+(d.isToday?" today":"");
+  var mark=d.done?icon("check"):d.frozen?"쉼":d.date.slice(8);
+  return '<div class="'+cls+'"><div class="dot">'+mark+'</div><div class="dow">'+d.label+(d.isToday?" · 오늘":"")+"</div></div>";
+ }).join("");
+ var msg = st.streak>0
+  ? "최근 "+st.streak+"일 흐름을 이어가고 있어요."+(st.freezeUsed?" 하루 쉰 날은 유예로 지켜 드렸어요.":"")
+  : "오늘 작은 도전 1개만 완료하면 첫 스탬프가 켜져요.";
+ return '<div class="card"><div class="row"><h3>7일 스트릭</h3><span class="spacer"></span>'
+  +(st.streak>0?'<span class="tag">'+st.streak+"일째 이어가는 중</span>":"")+"</div>"
+  +'<div class="stamps mt16">'+stamps+"</div>"
+  +'<p class="dim mt16" style="margin-bottom:0">'+msg+" 돌봄으로 하루 빠져도 주 1회는 흐름이 끊기지 않게 유예해 드려요.</p></div>";
+}
+function surveyDueItems(){
+ var now=Date.now();
+ return S.tracking.filter(function(t){
+  if(t.status!=="clicked"||!t.firstClickedAt) return false;
+  if(t.surveyResult==="applied"||t.surveyResult==="mismatch") return false;
+  if(t.surveyNextAt&&new Date(t.surveyNextAt).getTime()>now) return false;
+  var base=t.surveyNextAt||t.firstClickedAt;
+  return now-new Date(base).getTime()>=72*3600000;
+ });
+}
+function surveyHtml(){
+ var due=surveyDueItems();
+ if(!due.length) return "";
+ var t=due[0];
+ var opp=OPPORTUNITIES.filter(function(o){return o.id===t.oppId;})[0];
+ if(!opp) return "";
+ return '<section><div class="card" style="background:#fdf0e4">'
+  +'<p class="kicker" style="margin:0">3일 후 확인</p>'
+  +'<h3 class="mt8">3일 전 살펴본 ‘'+esc(opp.title)+'’, 어떻게 진행되셨나요?</h3>'
+  +'<div class="row mt16">'
+  +'<button class="btn primary small-btn" onclick="answerSurvey(\''+t.oppId+'\',\'applied\')">'+(opp.type==="job"?"지원 완료했어요":"신청 완료했어요")+"</button>"
+  +'<button class="btn ghost small-btn" onclick="answerSurvey(\''+t.oppId+'\',\'thinking\')">아직 고민 중이에요</button>'
+  +'<button class="btn ghost small-btn" onclick="answerSurvey(\''+t.oppId+'\',\'mismatch\')">조건이 안 맞았어요</button>'
+  +"</div></div></section>";
+}
+function answerSurvey(oppId,result){
+ var t=S.tracking.filter(function(x){return x.oppId===oppId;})[0];
+ if(!t) return;
+ if(result==="mismatch"){
+  openModal('<h3>어떤 조건이 안 맞았나요?</h3><p class="dim">하나만 골라 주세요. 다음 탐색에 참고할 수 있게 기록해 둘게요.</p>'
+   +'<div class="chips mt16">'+MISMATCH_REASONS.map(function(r){
+     return '<button class="chip" onclick="answerMismatch(\''+oppId+"','"+r+"')\">"+r+"</button>";
+    }).join("")+"</div>");
+  return;
+ }
+ t.surveyResult=result;
+ if(result==="applied"){ t.status="applied"; toast("축하해요. 트래커에 완료로 기록했어요."); }
+ else { t.surveyNextAt=new Date(Date.now()+72*3600000).toISOString(); toast("괜찮아요. 3일 뒤에 다시 여쭤볼게요."); }
+ t.updatedAt=new Date().toISOString();
+ save(); autoComplete(["m-tracker"]); render();
+}
+function answerMismatch(oppId,reason){
+ var t=S.tracking.filter(function(x){return x.oppId===oppId;})[0];
+ if(t){ t.surveyResult="mismatch"; t.mismatchReason=reason; t.status="dismissed"; t.updatedAt=new Date().toISOString(); save(); }
+ closeModal(); toast("기록했어요. 조건에 맞는 다른 안내를 찾아보세요."); render();
+}
+function openModal(html){
+ document.getElementById("modal-root").innerHTML=
+  '<div class="modal-back" onclick="if(event.target===this)closeModal()"><div class="modal" role="dialog" aria-modal="true">'+html+"</div></div>";
+}
+function closeModal(){ document.getElementById("modal-root").innerHTML=""; }
+
+/* ---------- 홈 (인트로) ---------- */
+function viewHome(){
+ var tagCount=S.experience.tags.length;
+ var trialsDone=completedTrialCount();
+ var missionCount=S.missions.filter(function(m){return m.completed;}).length;
+ var hasProgress=tagCount>0||trialsDone>0||missionCount>0||S.profile.done;
+ var rec=S.experience.recommendedJob;
+ var recDone=rec&&S.trials[rec]&&S.trials[rec].status==="completed";
+ var nextTrial=TRIAL_JOBS.filter(function(j){return !(S.trials[j.id]&&S.trials[j.id].status==="completed");})[0];
+
+ var heroCta;
+ if(!S.profile.done) heroCta='<button class="btn primary" onclick="go(\'onboarding\',{onboardingStep:0})">1분 프로필부터 시작하기 '+icon("arrow")+'</button><span class="dim">가입 없이 바로 쓸 수 있어요</span>';
+ else if(!S.experience.submitted) heroCta='<button class="btn primary" onclick="go(\'experience\',{questionIndex:0})">내 경험 번역해 보기 '+icon("arrow")+'</button><span class="dim">질문지 5문항, 3분이면 돼요</span>';
+ else if(trialsDone===TRIAL_JOBS.length) heroCta='<button class="btn primary" onclick="go(\'career\')">간이 이력서 점검하기 '+icon("arrow")+'</button><span class="dim">다섯 직무 체험을 모두 마쳤어요</span>';
+ else heroCta='<button class="btn primary" onclick="go(\'trials\')">'+(recDone?esc(nextTrial.title)+" 체험해 보기":"탐색 제안 직무 체험하기")+" "+icon("arrow")+'</button><span class="dim">탐색 제안 직무는 '+esc(jobTitle(rec))+"예요</span>";
+
+ var journey=[
+  {step:"1단계 · 경험 발견",title:"AI 인생경력 번역기",desc:"질문지 5문항의 답변을 정해진 규칙으로 계산해 역량 태그와 이력서 문장으로 바꿔요. AI가 임의로 지어내지 않습니다.",cta:S.experience.submitted?"내 역량 다시 보기":"경험 기록하기",page:S.experience.submitted?"result":"experience"},
+  {step:"2단계 · 직무 체험",title:"AI 직무 탐험 스튜디오",desc:"경영지원·마케팅·CS·콘텐츠·교육운영, 다섯 직무의 실제 업무와 비슷한 과제를 10분씩 해 보고 고르세요.",cta:trialsDone>0?"직무 체험 이어하기 ("+trialsDone+"/"+TRIAL_JOBS.length+")":"직무 체험하기",page:"trials"},
+  {step:"3단계 · 작은 도전",title:"마이크로 커리어 챌린지",desc:"하루 10~20분의 작은 실천이 취업에 쓸 결과물로 쌓여요. 7일 챌린지와 30일 루프도 함께해요.",cta:missionCount>0?"작은 도전 이어하기 (누적 "+missionCount+"회)":"작은 도전 보기",page:"challenge"},
+  {step:"4단계 · 이력서와 연계",title:"내 커리어와 간이 이력서",desc:"쌓인 기록이 자동으로 모여 간이 이력서가 됩니다. 복사하거나 파일로 저장해 지원에 쓰세요.",cta:"내 커리어 보기",page:"career"}
+ ];
+
+ var html='<section style="margin-top:36px"><p class="kicker" style="margin:0">40~50대 여성을 위한 AI 커리어 전환</p>'
+  +"<h1>경력이 멈춘 것이 아니라,<br><span class=\"accent\">새로운 시작</span>을 준비한<br>시간입니다.</h1>"
+  +'<p class="lead mt16">공고부터 뒤지는 대신, 내 경험을 직무 언어로 번역하고, 해 보고 고르고, 결과물을 하나씩 쌓아 실제 취업까지 함께합니다.</p>'
+  +'<div class="row mt24">'+heroCta+"</div></section>";
+
+ html+='<section><div class="grid2">'
+  +'<div class="card"><span class="badge gray">Before</span><p class="mt16" style="font-size:19px;font-weight:700">“10년 넘게 집에 있었는데, 이력서에 쓸 게 없어요.”</p><p class="dim" style="margin-bottom:0">경험이 없는 게 아니라, 직무 언어로 번역되지 않았을 뿐이에요.</p></div>'
+  +'<div class="card green"><span class="badge done">After</span><p class="mt16" style="font-size:19px;font-weight:700">“일정·예산 관리와 조율 역량이 있고, 경영지원 직무부터 탐색하면 되겠네요.”</p><p class="dim" style="margin-bottom:0">기대하는 변화의 예시예요. 실제 사용자 후기가 아닙니다.</p></div>'
+  +"</div></section>";
+
+ if(hasProgress){
+  html+='<section><div class="card green"><p class="dim" style="margin:0;font-weight:800">쌓인 나의 결과물</p>'
+   +'<div class="row mt16" style="gap:32px">'
+   +'<div><div style="font-size:36px;font-weight:800;line-height:1.1">'+tagCount+'</div><div class="dim">발견한 역량</div></div>'
+   +'<div><div style="font-size:36px;font-weight:800;line-height:1.1">'+trialsDone+'</div><div class="dim">완료한 체험</div></div>'
+   +'<div><div style="font-size:36px;font-weight:800;line-height:1.1">'+missionCount+'</div><div class="dim">누적 작은 도전</div></div>'
+   +"</div></div></section>";
+ }
+
+ html+=surveyHtml();
+
+ html+='<section><div class="row"><h2>오늘의 작은 도전</h2><span class="spacer"></span>'
+  +'<button class="btn ghost small-btn" onclick="go(\'challenge\')">도전 전체 보기</button></div>'
+  +'<p class="dim">하루 3개, 각 3~15분이면 돼요. 행동으로 이어지는 도전은 실제로 해 보면 자동으로 완료됩니다.</p>'
+  +missionListHtml(pickDailyMissions())
+  +'<div class="mt16">'+streakHtml()+"</div></section>";
+
+ if(rec&&!recDone){
+  html+='<section><div class="card green"><p class="dim" style="margin:0;font-weight:800">탐색 제안 · 단정이 아니에요</p>'
+   +'<h2 class="mt8">'+esc(jobTitle(rec))+' 직무, 10분만 해 보세요</h2>'
+   +'<p class="dim">답변을 바탕으로 먼저 살펴보면 좋겠다고 제안하는 직무예요. 정답은 아니니, 해 보고 흥미도와 난이도를 기록해 다른 직무와 비교해 보세요.</p>'
+   +'<button class="btn white mt8" onclick="openTrial(\''+rec+'\')">탐색 제안 직무 체험하기 '+icon("arrow")+"</button></div></section>";
+ }
+
+ html+='<section><h2>발견하고, 체험하고, 쌓아갑니다</h2><div class="grid2 mt24">'
+  +journey.map(function(j){
+    return '<article class="card" style="display:flex;flex-direction:column"><p class="kicker" style="margin:0">'+j.step+"</p>"
+     +'<h3 class="mt8">'+j.title+'</h3><p class="dim" style="flex:1">'+j.desc+"</p>"
+     +'<div><button class="btn ghost small-btn" onclick="go(\''+j.page+'\')">'+j.cta+" "+icon("arrow")+"</button></div></article>";
+   }).join("")
+  +"</div></section>";
+
+ html+='<section><div class="card"><h3>채용·교육은 공식 사이트에서 확인하세요</h3>'
+  +'<p class="dim">공고는 매일 바뀌어서, 이곳에서는 가짜 공고를 만들지 않고 고용24·여성경력온센터·서울시50플러스 공식 검색으로 안내해요. 살펴본 안내는 지원·수강 트래커에 자동으로 기록됩니다.</p>'
+  +'<button class="btn green small-btn" onclick="go(\'jobs\')">공식 링크와 트래커 보기 '+icon("arrow")+"</button></div></section>";
+
+ return html+footerHtml();
+}
+
+/* ---------- FR-01 온보딩 칩 선택 3단계 ---------- */
+function viewOnboarding(){
+ var step=view.onboardingStep;
+ var steps=[
+  {title:"경력 공백 기간은 어느 정도인가요?",help:"하나만 골라 주세요.",options:GAP_PERIODS,multi:false,
+   selected:function(){return S.profile.gap?[S.profile.gap]:[];}},
+  {title:"이전 주요 경험은 무엇인가요?",help:"해당하는 것을 모두 골라 주세요. 최소 1개는 필요해요.",options:PREV_ROLES,multi:true,
+   selected:function(){return S.profile.prevRoles;}},
+  {title:"희망 근무 형태는요?",help:"복수 선택할 수 있어요. 아직 모르겠으면 건너뛰어도 돼요.",options:PREFERRED_WORK,multi:true,
+   selected:function(){return S.profile.workTypes;}}
+ ];
+ var cur=steps[step];
+ var selected=cur.selected();
+ var canNext=step===2||selected.length>0;
+ var html='<div class="narrow"><section style="margin-top:36px">'
+  +'<div class="row"><span class="step-label">프로필 '+(step+1)+" / 3</span><span class=\"spacer\"></span>"
+  +'<button class="btn ghost small-btn" onclick="go(\'home\')">나중에 하기</button></div>'
+  +'<div class="progress mt16"><i style="width:'+((step+1)/3*100)+'%"></i></div>'
+  +'<p class="kicker mt32" style="margin-bottom:0">처음 만나요, 천천히 알려주세요</p>'
+  +"<h2 class=\"mt8\">"+cur.title+"</h2><p class=\"dim\">"+cur.help+"</p>"
+  +'<div class="chips mt24">'+cur.options.map(function(opt){
+     var on=selected.indexOf(opt)>=0;
+     return '<button class="chip'+(on?" on":"")+'" aria-pressed="'+on+'" onclick="toggleOnboarding('+step+",'"+opt+"')\">"+esc(opt)+"</button>";
+    }).join("")+"</div>"
+  +'<div class="row mt32">'
+  +(step>0?'<button class="btn ghost" onclick="go(\'onboarding\',{onboardingStep:'+(step-1)+'})">이전</button>':"")
+  +'<span class="spacer"></span>'
+  +(step<2
+    ? '<button class="btn primary" '+(canNext?"":"disabled")+' onclick="go(\'onboarding\',{onboardingStep:'+(step+1)+'})">다음으로 '+icon("arrow")+"</button>"
+    : '<button class="btn primary" onclick="finishOnboarding()">프로필 저장하고 경험 기록하기 '+icon("arrow")+"</button>")
+  +"</div>"
+  +'<p class="dim small mt24">날짜를 입력할 필요는 없어요. 고른 내용은 이 브라우저에만 저장되고, 내 커리어에서 언제든 바꿀 수 있어요.</p>'
+  +"</section></div>";
+ return html;
+}
+function toggleOnboarding(step,opt){
+ if(step===0) S.profile.gap=opt;
+ else{
+  var arr=step===1?S.profile.prevRoles:S.profile.workTypes;
+  var i=arr.indexOf(opt);
+  if(i>=0) arr.splice(i,1); else arr.push(opt);
+ }
+ save(); render();
+}
+function finishOnboarding(){
+ S.profile.done=true; save();
+ autoComplete(["m-profile"]);
+ toast("프로필을 저장했어요. 이제 경험을 기록해 볼까요?");
+ go("experience",{questionIndex:0});
+}
+
+/* ---------- FR-02 경험 질문지 ---------- */
+function viewExperience(){
+ var qi=view.questionIndex;
+ var q=QUESTIONS[qi];
+ var answer=S.experience.answers[qi];
+ var answered=S.experience.answers.filter(function(a){return a.chips.length>0;}).length;
+ var html='<div class="narrow"><section style="margin-top:36px">'
+  +'<div class="row"><span class="step-label">경험 질문지 '+(qi+1)+" / 5 · "+esc(q.title)+'</span><span class="spacer"></span>'
+  +'<span class="badge gray">'+answered+"문항 답변함</span></div>"
+  +'<div class="progress mt16"><i style="width:'+((qi+1)/5*100)+'%"></i></div>'
+  +"<h2 class=\"mt32\">Q"+(qi+1)+". "+esc(q.question)+"</h2>"
+  +'<p class="dim">가장 가까운 보기를 1개 이상, 최대 2개까지 골라 주세요.</p>'
+  +'<div class="mt24" style="display:grid;gap:12px">'+q.chips.map(function(chip){
+     var on=answer.chips.indexOf(chip.id)>=0;
+     return '<button class="choice'+(on?" on":"")+'" aria-pressed="'+on+'" onclick="toggleChip('+qi+",'"+chip.id+"')\">"
+      +'<span class="radio" aria-hidden="true"></span><span>'+esc(chip.label)+"</span></button>";
+    }).join("")+"</div>"
+  +'<div class="field mt24"><label for="memo">한 줄 메모 (선택)</label>'
+  +'<input type="text" id="memo" maxlength="100" placeholder="'+esc(q.memoPlaceholder)+'" value="'+esc(answer.memo)+'" oninput="updateMemo('+qi+',this.value)">'
+  +'<div class="char-count"><span id="memo-count">'+answer.memo.length+"</span> / 100자 · 메모를 적으면 이력서 문장에 그대로 반영돼요</div></div>"
+  +'<div class="row mt32">'
+  +(qi>0?'<button class="btn ghost" onclick="go(\'experience\',{questionIndex:'+(qi-1)+'})">이전 질문</button>':"")
+  +'<span class="spacer"></span>'
+  +(qi<4
+    ? '<button class="btn primary" '+(answer.chips.length?"":"disabled")+' onclick="go(\'experience\',{questionIndex:'+(qi+1)+'})">다음 질문 '+icon("arrow")+"</button>"
+    : '<button class="btn primary" '+(answered===5?"":"disabled")+' onclick="submitExperience()">내 역량 확인하기 '+icon("arrow")+"</button>")
+  +"</div>"
+  +(qi===4&&answered<5?'<p class="dim small mt16">아직 답하지 않은 문항이 있어요. 이전 질문으로 돌아가 모두 골라 주세요.</p>':"")
+  +'<div class="card mt32" style="background:var(--green-soft);border-color:#cfe0d4"><p style="margin:0"><strong>이 답변이 역량 태그를 만듭니다.</strong> 칩마다 정해진 역량 점수를 더해 상위 태그와 탐색 제안 직무, 이력서 문장 3개를 도출해요. 없는 경험을 지어내지 않습니다.</p></div>'
+  +"</section></div>";
+ return html;
+}
+function toggleChip(qi,chipId){
+ var answer=S.experience.answers[qi];
+ var i=answer.chips.indexOf(chipId);
+ if(i>=0) answer.chips.splice(i,1);
+ else{
+  if(answer.chips.length>=2){ toast("문항마다 최대 2개까지 고를 수 있어요."); return; }
+  answer.chips.push(chipId);
+ }
+ save(); render();
+}
+function updateMemo(qi,value){
+ S.experience.answers[qi].memo=value.slice(0,100);
+ save();
+ var c=document.getElementById("memo-count");
+ if(c) c.textContent=S.experience.answers[qi].memo.length;
+}
+function submitExperience(){
+ var derived=deriveExperience();
+ S.experience.tags=derived.tags;
+ S.experience.tagScores=derived.tagScores;
+ S.experience.jobScores=derived.jobScores;
+ S.experience.recommendedJob=derived.recommendedJob;
+ S.experience.secondJob=derived.secondJob;
+ S.experience.sentences=derived.sentences;
+ S.experience.submitted=true;
+ save();
+ autoComplete(["m-experience"]);
+ go("result");
+}
+
+/* ---------- FR-02 역량 결과 ---------- */
+function viewResult(){
+ if(!S.experience.submitted){
+  return '<div class="narrow"><section style="margin-top:48px"><div class="card" style="text-align:center;padding:40px 28px">'
+   +"<h2>아직 경험 기록이 없어요</h2><p class=\"dim\">질문지 5문항에 답하면 역량 태그와 탐색 제안 직무, 이력서 문장을 만들어 드려요.</p>"
+   +'<button class="btn primary mt16" onclick="go(\'experience\',{questionIndex:0})">경험 기록하기 '+icon("arrow")+"</button></div></section></div>"+footerHtml();
+ }
+ var exp=S.experience;
+ var maxTag=Math.max.apply(null,exp.tagScores.map(function(t){return t.score;}).concat([1]));
+ var maxJob=Math.max.apply(null,exp.jobScores.map(function(j){return j.score;}).concat([1]));
+ var included=exp.sentences.filter(function(s){return s.included;});
+
+ var html='<section style="margin-top:36px"><p class="kicker" style="margin:0">경험 번역 결과</p>'
+  +"<h1 style=\"font-size:clamp(30px,5vw,42px)\">이렇게 정리해 봤어요</h1>"
+  +'<p class="lead mt16">답변 칩의 역량 점수를 더해 도출한 결과예요. 단정이 아니라 탐색의 출발점으로 봐 주세요.</p></section>';
+
+ html+='<section><div class="grid2">'
+  +'<div class="card"><h3>핵심 역량 태그</h3><div class="chips mt16">'
+  +exp.tags.map(function(t){return '<span class="tag">'+esc(t)+"</span>";}).join("")+"</div>"
+  +'<div class="mt24">'+exp.tagScores.map(function(t){
+     return '<div class="bar-row"><span style="font-weight:700">'+esc(t.tag)+'</span><span class="bar"><i style="width:'+Math.round(t.score/maxTag*100)+'%"></i></span><span class="dim">'+t.score+"점</span></div>";
+    }).join("")+"</div>"
+  +'<p class="dim small mt16" style="margin-bottom:0">선택한 칩마다 주 역량 +2점, 보조 역량 +1점을 더한 값이에요.</p></div>'
+  +'<div class="card green"><p class="dim" style="margin:0;font-weight:800">탐색 제안 직무</p>'
+  +'<h2 class="mt8">'+esc(jobTitle(exp.recommendedJob))+"</h2>"
+  +'<p class="dim">그다음으로 살펴볼 직무는 '+esc(jobTitle(exp.secondJob))+"예요. 두 직무 모두 10분 체험으로 비교해 보세요.</p>"
+  +'<div class="row mt16"><button class="btn white small-btn" onclick="openTrial(\''+exp.recommendedJob+'\')">'+esc(jobTitle(exp.recommendedJob))+" 체험하기</button>"
+  +'<button class="btn ghost small-btn" onclick="openTrial(\''+exp.secondJob+'\')">'+esc(jobTitle(exp.secondJob))+" 체험하기</button></div>"
+  +'<div class="mt24">'+exp.jobScores.map(function(j){
+     return '<div class="bar-row"><span style="font-weight:700">'+esc(jobTitle(j.jobId))+'</span><span class="bar" style="background:rgba(255,255,255,.25)"><i style="width:'+Math.round(j.score/maxJob*100)+'%;background:#f6cfae"></i></span><span>'+j.score+"</span></div>";
+    }).join("")+"</div></div>"
+  +"</div></section>";
+
+ html+='<section><h2>이력서 문장 3개</h2>'
+  +'<p class="dim">실제 경험과 맞는 문장만 골라 사실 확인을 해 주세요. 확인한 문장만 간이 이력서에 들어갑니다. 문장은 직접 고칠 수도 있어요.</p>'
+  +'<div style="display:grid;gap:14px" class="mt16">'
+  +included.map(function(s){
+     var idx=exp.sentences.indexOf(s);
+     return '<div class="card"><div class="row"><span class="badge">Q'+(s.questionIndex+1)+' 답변에서</span><span class="spacer"></span>'
+      +(s.confirmed?'<span class="badge done">사실 확인 완료</span>':"")+"</div>"
+      +'<div class="field mt16"><label class="sr-only" for="sent-'+idx+'">이력서 문장</label>'
+      +'<textarea id="sent-'+idx+'" maxlength="400" onchange="editSentence('+idx+',this.value)">'+esc(s.text)+"</textarea></div>"
+      +'<div class="row mt16"><button class="btn '+(s.confirmed?"green":"ghost")+' small-btn" aria-pressed="'+s.confirmed+'" onclick="toggleConfirm('+idx+')">'
+      +(s.confirmed?icon("check")+" 사실과 맞아요":"실제 경험과 맞으면 눌러 주세요")+"</button>"
+      +'<span class="dim small">고친 뒤 다른 곳을 누르면 저장돼요</span></div></div>';
+    }).join("")
+  +"</div>"
+  +'<details class="mt24"><summary style="font-weight:800;cursor:pointer;min-height:44px;display:flex;align-items:center">선택한 칩 전체에서 나온 문장 후보 보기</summary>'
+  +'<div class="card mt8"><ul style="margin:0;padding-left:20px">'
+  +exp.sentences.map(function(s){return "<li>"+esc(s.text)+(s.included?' <span class="badge done">대표 문장</span>':"")+"</li>";}).join("")
+  +"</ul></div></details>"
+  +'<div class="row mt32"><button class="btn ghost" onclick="go(\'experience\',{questionIndex:0})">질문지 다시 답하기</button>'
+  +'<span class="spacer"></span><button class="btn primary" onclick="go(\'career\')">내 커리어에서 이력서 보기 '+icon("arrow")+"</button></div></section>";
+
+ return html+footerHtml();
+}
+function editSentence(idx,value){
+ var s=S.experience.sentences[idx];
+ if(!s) return;
+ s.text=value.trim().slice(0,400);
+ s.confirmed=true;
+ save(); autoComplete(["m-sentence"]);
+ toast("문장을 저장했어요. 직접 고친 문장은 사실 확인한 것으로 표시해요.");
+ render();
+}
+function toggleConfirm(idx){
+ var s=S.experience.sentences[idx];
+ if(!s) return;
+ s.confirmed=!s.confirmed;
+ save();
+ if(s.confirmed) autoComplete(["m-sentence"]);
+ render();
+}
+
+/* ---------- FR-03 직무 미니 체험 ---------- */
+function trialState(id){
+ if(!S.trials[id]) S.trials[id]={status:"not_started",answers:[null,null],subjective:"",interest:0,difficulty:"",completedAt:null};
+ return S.trials[id];
+}
+function openTrial(id){
+ trialState(id); save();
+ go("trial-detail",{trialId:id});
+}
+function viewTrials(){
+ var rec=S.experience.recommendedJob;
+ var html='<section style="margin-top:36px"><p class="kicker" style="margin:0">AI 직무 탐험 스튜디오</p>'
+  +"<h1 style=\"font-size:clamp(30px,5vw,42px)\">직무 미니 체험</h1>"
+  +'<p class="lead mt16">실제 업무와 비슷한 과제를 10~15분 해 보고, 흥미도와 체감 난이도를 기록해 나에게 맞는 일을 비교해 보세요.</p></section>'
+  +'<section><div class="grid2">'
+  +TRIAL_JOBS.map(function(j){
+    var t=S.trials[j.id];
+    var status=t?t.status:"not_started";
+    var badge=status==="completed"?'<span class="badge done">완료</span>'
+      :status==="draft"?'<span class="badge">진행 중</span>':'<span class="badge gray">미진행</span>';
+    var recBadge=rec===j.id?' <span class="badge">탐색 제안 직무</span>':"";
+    var evalLine=(t&&status==="completed")
+      ? '<p class="dim small mt8" style="margin-bottom:0">흥미도 '+t.interest+"점 · 체감 난이도 "+esc(t.difficulty)+"</p>":"";
+    return '<article class="card" style="display:flex;flex-direction:column">'
+     +'<div class="row">'+badge+recBadge+'<span class="spacer"></span><span class="dim small">약 '+j.minutes+"분 · 난이도 "+j.difficulty+"</span></div>"
+     +'<h3 class="mt16">'+esc(j.title)+'</h3><p style="font-weight:700;margin:4px 0 0">'+esc(j.taskTitle)+"</p>"
+     +'<p class="dim" style="flex:1">'+esc(j.dayTasks)+"</p>"
+     +'<div class="chips">'+j.competencies.map(function(c){return '<span class="tag green">'+esc(c)+"</span>";}).join("")+"</div>"
+     +evalLine
+     +'<div class="mt16"><button class="btn '+(status==="completed"?"ghost":"primary")+' small-btn" onclick="openTrial(\''+j.id+'\')">'
+     +(status==="completed"?"다시 해 보기":status==="draft"?"이어서 하기":"체험 시작하기")+" "+icon("arrow")+"</button></div></article>";
+   }).join("")
+  +"</div></section>";
+ return html+footerHtml();
+}
+function viewTrialDetail(){
+ var j=TRIAL_JOBS.filter(function(x){return x.id===view.trialId;})[0]||TRIAL_JOBS[0];
+ var t=trialState(j.id);
+ var submitted=t.status==="completed";
+ var allAnswered=t.answers.every(function(a){return a!==null;})&&t.subjective.trim().length>=10;
+ var html='<div class="narrow"><section style="margin-top:32px">'
+  +'<button class="btn ghost small-btn" onclick="go(\'trials\')">← 직무 목록</button>'
+  +'<p class="kicker mt24" style="margin-bottom:0">'+esc(j.title)+" · 약 "+j.minutes+"분 · 난이도 "+j.difficulty+"</p>"
+  +"<h2 class=\"mt8\">"+esc(j.taskTitle)+"</h2>"
+  +'<div class="card green mt24"><p style="margin:0;font-size:19px;line-height:1.65">'+esc(j.scenario)+"</p></div>";
+
+ j.questions.forEach(function(q,qi){
+  html+='<div class="mt32"><h3>Q'+(qi+1)+". "+esc(q.question)+'</h3><div style="display:grid;gap:12px" class="mt16">'
+   +q.choices.map(function(choice,ci){
+     var on=t.answers[qi]===ci;
+     return '<button class="choice'+(on?" on":"")+'" aria-pressed="'+on+'" onclick="answerTrial(\''+j.id+"',"+qi+","+ci+')">'
+      +'<span class="radio" aria-hidden="true"></span><span>'+esc(choice)+"</span></button>";
+    }).join("")+"</div>";
+  if(submitted){
+   var correct=t.answers[qi]===q.answer;
+   html+='<div class="explain'+(correct?"":" wrong")+'"><strong>'+(correct?"잘 고르셨어요.":"이렇게 보면 더 좋아요.")+"</strong> "+esc(q.explanation)+"</div>";
+  }
+  html+="</div>";
+ });
+
+ html+='<div class="field mt32"><label for="subj">직접 써 보기 — '+esc(j.subjective.prompt)+"</label>"
+  +'<textarea id="subj" maxlength="300" placeholder="'+esc(j.subjective.placeholder)+'" oninput="updateSubjective(\''+j.id+'\',this.value)">'+esc(t.subjective)+"</textarea>"
+  +'<div class="char-count"><span id="subj-count">'+t.subjective.length+"</span> / 300자 · 10자 이상 써 주세요</div></div>";
+ if(submitted) html+='<div class="explain"><strong>현직자 가이드</strong> '+esc(j.subjective.guide)+"</div>";
+
+ if(!submitted){
+  html+='<div class="row mt32"><span class="dim small">답변은 자동으로 임시저장돼요. 중간에 나가도 이어서 할 수 있어요.</span><span class="spacer"></span>'
+   +'<button class="btn primary" '+(allAnswered?"":"disabled")+' onclick="submitTrial(\''+j.id+'\')">제출하고 해설 보기</button></div>';
+ }else{
+  html+='<div class="card mt32"><h3>이 일, 얼마나 흥미로웠나요?</h3>'
+   +'<div class="stars mt8" role="radiogroup" aria-label="흥미도 1~5점">'
+   +[1,2,3,4,5].map(function(n){
+     return '<button class="'+(t.interest>=n?"on":"")+'" aria-label="'+n+'점" onclick="setInterest(\''+j.id+"',"+n+')">★</button>';
+    }).join("")+"</div>"
+   +'<p class="dim small" style="margin:0">'+(t.interest?t.interest+"점으로 기록했어요.":"별을 눌러 기록해 주세요.")+"</p>"
+   +'<h3 class="mt24">체감 난이도는요?</h3><div class="chips mt16">'
+   +["쉬웠어요","할 만했어요","어려웠어요"].map(function(d){
+     return '<button class="chip'+(t.difficulty===d?" on":"")+'" aria-pressed="'+(t.difficulty===d)+'" onclick="setDifficulty(\''+j.id+"','"+d+"')\">"+d+"</button>";
+    }).join("")+"</div>"
+   +'<p class="dim small mt16" style="margin-bottom:0">흥미도와 난이도는 내 커리어에 기록돼 직무 비교에 쓰여요.</p></div>';
+
+  var rec=S.experience.recommendedJob;
+  var next=TRIAL_JOBS.filter(function(x){return x.id!==j.id&&!(S.trials[x.id]&&S.trials[x.id].status==="completed");})[0];
+  html+='<section><div class="card" style="background:#fdf0e4"><h3>다음 걸음</h3>';
+  if(rec===j.id&&next){
+   html+='<p class="dim">탐색 제안 직무 체험을 마쳤어요. 연관 직무인 '+esc(next.title)+"도 해 보고 비교해 보거나, 관련 채용·교육 안내를 살펴보세요.</p>"
+    +'<div class="row"><button class="btn primary small-btn" onclick="openTrial(\''+next.id+'\')">'+esc(next.title)+" 체험하기</button>"
+    +'<button class="btn ghost small-btn" onclick="go(\'jobs\')">채용·교육 안내 보기</button></div>';
+  }else if(next){
+   html+='<p class="dim">아직 해 보지 않은 직무가 남아 있어요. '+esc(next.title)+" 체험도 10분이면 돼요.</p>"
+    +'<div class="row"><button class="btn primary small-btn" onclick="openTrial(\''+next.id+'\')">'+esc(next.title)+" 체험하기</button>"
+    +'<button class="btn ghost small-btn" onclick="go(\'career\')">내 커리어 보기</button></div>';
+  }else{
+   html+='<p class="dim">다섯 직무 체험을 모두 마쳤어요. 간이 이력서를 점검하고 채용·교육 안내로 넘어가 볼까요?</p>'
+    +'<div class="row"><button class="btn primary small-btn" onclick="go(\'career\')">간이 이력서 점검하기</button>'
+    +'<button class="btn ghost small-btn" onclick="go(\'jobs\')">채용·교육 안내 보기</button></div>';
+  }
+  html+="</div></section>";
+ }
+ html+="</section></div>";
+ return html+footerHtml();
+}
+function answerTrial(id,qi,ci){
+ var t=trialState(id);
+ t.answers[qi]=ci;
+ if(t.status==="not_started") t.status="draft";
+ save(); render();
+}
+function updateSubjective(id,value){
+ var t=trialState(id);
+ t.subjective=value.slice(0,300);
+ if(t.status==="not_started"&&value.trim()) t.status="draft";
+ save();
+ var c=document.getElementById("subj-count");
+ if(c) c.textContent=t.subjective.length;
+ var btn=document.querySelector(".narrow .btn.primary");
+ if(btn) btn.disabled=!(t.answers.every(function(a){return a!==null;})&&t.subjective.trim().length>=10);
+}
+function submitTrial(id){
+ var t=trialState(id);
+ t.status="completed";
+ t.completedAt=new Date().toISOString();
+ if(!t.interest) t.interest=0;
+ save();
+ autoComplete(["m-trial","m-trial2"]);
+ toast("체험을 완료했어요. 해설과 가이드를 확인해 보세요.");
+ render();
+}
+function setInterest(id,n){ trialState(id).interest=n; save(); render(); }
+function setDifficulty(id,d){ trialState(id).difficulty=d; save(); render(); }
+
+/* ---------- FR-04 작은 도전 ---------- */
+function viewChallenge(){
+ var missions=pickDailyMissions();
+ var doneToday=missions.filter(function(m){var l=missionLog(m.id);return l&&l.completed;}).length;
+ var totalDone=S.missions.filter(function(m){return m.completed;}).length;
+ var html='<section style="margin-top:36px"><p class="kicker" style="margin:0">마이크로 커리어 챌린지</p>'
+  +"<h1 style=\"font-size:clamp(30px,5vw,42px)\">작은 도전</h1>"
+  +'<p class="lead mt16">거창한 계획 대신 하루 10~20분. 행동으로 이어지는 도전은 실제로 해 보면 자동으로 완료되고, 스트릭 스탬프가 켜져요.</p></section>';
+
+ html+='<section><div class="row"><h2>오늘의 작은 도전</h2><span class="badge '+(doneToday===3?"done":"")+'">'+doneToday+" / 3 완료</span>"
+  +'<span class="spacer"></span><span class="dim small">누적 '+totalDone+"회 완료</span></div>"
+  +'<div class="mt16">'+missionListHtml(missions)+"</div>"
+  +'<div class="mt16">'+streakHtml()+"</div></section>";
+
+ html+='<section><div class="row"><h2>7일 챌린지</h2><span class="badge '+(S.challenge.length===7?"done":"")+'">'+S.challenge.length+" / 7일</span></div>"
+  +'<p class="dim">날짜에 묶이지 않아요. 쉬었다 돌아와도 다음 과제부터 이어서 하면 됩니다. 해낸 날을 눌러 체크하세요.</p>'
+  +'<div class="grid2 mt16">'
+  +CHALLENGE7.map(function(c){
+    var done=S.challenge.indexOf(c.day)>=0;
+    return '<div class="mission'+(done?" done":"")+'">'
+     +'<button class="check" aria-label="'+c.day+'일차 '+(done?"완료 취소":"완료 체크")+'" onclick="toggleChallenge('+c.day+')">'+(done?icon("check"):"")+"</button>"
+     +'<div style="flex:1"><div class="mission-title">'+c.day+"일차 · "+esc(c.title)+"</div>"
+     +'<div class="dim small mt8">약 '+c.minutes+"분 · 결과물: "+esc(c.output)+"</div></div></div>";
+   }).join("")
+  +"</div></section>";
+
+ var loopDone=S.loop.length;
+ html+='<section><div class="row"><h2>30일 루프</h2><span class="badge '+(loopDone===30?"done":"")+'">'+loopDone+" / 30일</span></div>"
+  +'<p class="dim">7일 챌린지 다음 걸음이에요. 연속 출석 압박 없이, 결과물이 쌓이는 순서로 4주 주제를 나눴어요.</p>'
+  +'<div class="progress mt16"><i style="width:'+Math.round(loopDone/30*100)+'%"></i></div>';
+ if(!S.loopStartedAt){
+  html+='<button class="btn green mt16" onclick="startLoop()">30일 루프 시작하기</button>';
+ }
+ var weeksToShow=view.showAllLoop?LOOP_WEEKS:LOOP_WEEKS.slice(0,2);
+ html+=weeksToShow.map(function(w){
+  var tasks=LOOP30.map(function(title,i){return {day:i+1,title:title};})
+   .filter(function(t){return Math.min(4,Math.ceil(t.day/7))===w.week;});
+  return '<div class="card mt16"><div class="row"><h3>'+w.week+"주차 · "+esc(w.title)+'</h3><span class="spacer"></span>'
+   +'<span class="dim small">'+tasks.filter(function(t){return S.loop.indexOf(t.day)>=0;}).length+" / "+tasks.length+" 완료</span></div>"
+   +'<p class="dim">'+esc(w.desc)+"</p>"
+   +tasks.map(function(t){
+     var done=S.loop.indexOf(t.day)>=0;
+     return '<div class="mission'+(done?" done":"")+'" style="padding:14px 16px">'
+      +'<button class="check" aria-label="'+t.day+'일차 '+(done?"완료 취소":"완료 체크")+'" onclick="toggleLoop('+t.day+')">'+(done?icon("check"):"")+"</button>"
+      +'<div class="mission-title" style="flex:1">'+t.day+"일차 · "+esc(t.title)+"</div></div>";
+    }).join("")
+   +"</div>";
+ }).join("");
+ html+='<button class="btn ghost mt16" onclick="view.showAllLoop=!view.showAllLoop;render()">'+(view.showAllLoop?"접기":"3~4주차까지 모두 보기")+"</button></section>";
+
+ return html+footerHtml();
+}
+function toggleChallenge(day){
+ var i=S.challenge.indexOf(day);
+ if(i>=0) S.challenge.splice(i,1);
+ else{ S.challenge.push(day); toast(day+"일차 챌린지를 완료했어요."); }
+ save(); render();
+}
+function startLoop(){
+ S.loopStartedAt=todayKst(); save();
+ toast("30일 루프를 시작했어요. 오늘 1일차부터 해 보세요.");
+ render();
+}
+function toggleLoop(day){
+ var i=S.loop.indexOf(day);
+ if(i>=0) S.loop.splice(i,1);
+ else{
+  S.loop.push(day);
+  if(!S.loopStartedAt) S.loopStartedAt=todayKst();
+  toast(day+"일차 루프 과제를 완료했어요.");
+  save(); autoComplete(["m-loop"]); render(); return;
+ }
+ save(); render();
+}
+
+/* ---------- FR-05 내 커리어와 간이 이력서 ---------- */
+function confirmedSentences(){
+ return S.experience.sentences.filter(function(s){return s.included&&s.confirmed;}).map(function(s){return s.text;});
+}
+function resumeText(){
+ var r=S.resume,t=r.toggles,lines=[];
+ lines.push(r.name.trim()||"이름을 입력해 주세요");
+ if(t.intro&&r.intro.trim()) lines.push(r.intro.trim());
+ if(t.contact){
+  var contact=[r.phone.trim(),r.email.trim()].filter(Boolean).join(" · ");
+  if(contact) lines.push(contact);
+ }
+ if(t.tags&&S.experience.tags.length){
+  lines.push(""); lines.push("[핵심 역량]"); lines.push(S.experience.tags.join(" · "));
+ }
+ if(t.sentences){
+  var sents=confirmedSentences();
+  if(sents.length){ lines.push(""); lines.push("[경험 요약]"); sents.forEach(function(s){lines.push("- "+s);}); }
+ }
+ if(t.trials){
+  var done=TRIAL_JOBS.filter(function(j){return S.trials[j.id]&&S.trials[j.id].status==="completed";});
+  if(done.length){
+   lines.push(""); lines.push("[직무 체험 이력]");
+   done.forEach(function(j){
+    var tr=S.trials[j.id];
+    lines.push("- "+j.title+" 미니 체험 완료 ("+j.taskTitle+")"+(tr.interest?" · 흥미도 "+tr.interest+"/5":""));
+   });
+  }
+ }
+ if(S.profile.done){
+  lines.push(""); lines.push("[희망 근무 형태]");
+  lines.push((S.profile.workTypes.length?S.profile.workTypes.join(", "):"탐색 중"));
+ }
+ return lines.join("\n");
+}
+function viewCareer(){
+ var r=S.resume;
+ var doneTrials=TRIAL_JOBS.filter(function(j){return S.trials[j.id]&&S.trials[j.id].status==="completed";});
+ var html='<section style="margin-top:36px"><p class="kicker" style="margin:0">커리어 보관함</p>'
+  +"<h1 style=\"font-size:clamp(30px,5vw,42px)\">내 커리어</h1>"
+  +'<p class="lead mt16">쌓인 기록이 한곳에 모여 간이 이력서가 됩니다. 사실 확인한 문장만 이력서에 들어가요.</p></section>';
+
+ html+='<section><div class="grid2">'
+  +'<div class="card"><div class="row"><h3>기본 프로필</h3><span class="spacer"></span>'
+  +'<button class="btn ghost small-btn" onclick="go(\'onboarding\',{onboardingStep:0})">'+(S.profile.done?"수정하기":"입력하기")+"</button></div>"
+  +(S.profile.done
+    ? '<p class="mt16" style="margin-bottom:0">경력 공백 <strong>'+esc(S.profile.gap||"-")+"</strong><br>이전 경험 <strong>"+esc(S.profile.prevRoles.join(", ")||"-")+"</strong><br>희망 근무 <strong>"+esc(S.profile.workTypes.join(", ")||"탐색 중")+"</strong></p>"
+    : '<p class="dim mt16" style="margin-bottom:0">아직 프로필이 없어요. 1분이면 정할 수 있어요.</p>')
+  +"</div>"
+  +'<div class="card"><div class="row"><h3>발견한 역량</h3><span class="spacer"></span>'
+  +'<button class="btn ghost small-btn" onclick="go(\''+(S.experience.submitted?"result":"experience")+'\',{questionIndex:0})">'+(S.experience.submitted?"결과 보기":"경험 기록하기")+"</button></div>"
+  +(S.experience.submitted
+    ? '<div class="chips mt16">'+S.experience.tags.map(function(t){return '<span class="tag">'+esc(t)+"</span>";}).join("")+"</div>"
+      +'<p class="dim mt16" style="margin-bottom:0">탐색 제안 직무: <strong>'+esc(jobTitle(S.experience.recommendedJob))+"</strong> · 사실 확인한 문장 "+confirmedSentences().length+"개</p>"
+    : '<p class="dim mt16" style="margin-bottom:0">질문지 5문항에 답하면 역량 태그가 여기에 모여요.</p>')
+  +"</div></div>";
+
+ html+='<div class="card mt16"><div class="row"><h3>직무 체험 기록</h3><span class="spacer"></span>'
+  +'<button class="btn ghost small-btn" onclick="go(\'trials\')">체험하러 가기</button></div>'
+  +(doneTrials.length
+    ? '<div class="mt16" style="display:grid;gap:10px">'+doneTrials.map(function(j){
+       var t=S.trials[j.id];
+       return '<div class="row" style="border:1px solid var(--border);border-radius:16px;padding:14px 16px;background:var(--surface2)">'
+        +"<strong>"+esc(j.title)+"</strong><span class=\"dim\">"+esc(j.taskTitle)+"</span><span class=\"spacer\"></span>"
+        +'<span class="badge done">흥미도 '+(t.interest||"-")+"/5</span>"
+        +(t.difficulty?'<span class="badge gray">'+esc(t.difficulty)+"</span>":"")+"</div>";
+      }).join("")+"</div>"
+    : '<p class="dim mt16" style="margin-bottom:0">아직 완료한 체험이 없어요. 10분 체험부터 해 보세요.</p>')
+  +'<div class="row mt16"><span class="dim">작은 도전 누적 <strong>'+S.missions.filter(function(m){return m.completed;}).length+"회</strong></span>"
+  +'<span class="dim">7일 챌린지 <strong>'+S.challenge.length+"/7일</strong></span>"
+  +'<span class="dim">30일 루프 <strong>'+S.loop.length+"/30일</strong></span>"
+  +'<span class="spacer"></span><button class="btn ghost small-btn" onclick="go(\'jobs\',{jobsTab:\'tracking\'})">지원·수강 현황 보기</button></div>'
+  +"</div></section>";
+
+ var toggles=[
+  {key:"contact",label:"기본 연락처",desc:"전화번호와 이메일"},
+  {key:"intro",label:"한 줄 자기소개",desc:"이력서 맨 위에 표시"},
+  {key:"tags",label:"핵심 역량",desc:"역량 태그 "+S.experience.tags.length+"개"},
+  {key:"sentences",label:"경험 요약",desc:"사실 확인한 문장 "+confirmedSentences().length+"개"},
+  {key:"trials",label:"직무 체험 이력",desc:"완료한 체험 "+doneTrials.length+"건"}
+ ];
+ html+='<section><h2>간이 이력서 빌더</h2><div class="grid2 mt24">'
+  +'<div class="card"><h3>내 정보</h3>'
+  +'<div class="field mt16"><label for="r-name">이름</label><input type="text" id="r-name" placeholder="예: 김OO" value="'+esc(r.name)+'" oninput="updateResume(\'name\',this.value)"></div>'
+  +'<div class="field mt16"><label for="r-phone">전화번호</label><input type="tel" id="r-phone" placeholder="010-0000-0000" value="'+esc(r.phone)+'" oninput="updateResume(\'phone\',this.value)"></div>'
+  +'<div class="field mt16"><label for="r-email">이메일</label><input type="email" id="r-email" placeholder="name@example.com" value="'+esc(r.email)+'" oninput="updateResume(\'email\',this.value)"></div>'
+  +'<div class="field mt16"><label for="r-intro">한 줄 자기소개</label><textarea id="r-intro" maxlength="200" placeholder="예: 일정과 예산을 꼼꼼히 챙겨 온 경험을 경영지원 업무에 쓰고 싶습니다." oninput="updateResume(\'intro\',this.value)">'+esc(r.intro)+"</textarea></div>"
+  +'<h3 class="mt24">포함할 섹션</h3>'
+  +toggles.map(function(t){
+    var on=!!r.toggles[t.key];
+    return '<div class="toggle-row"><div style="flex:1"><strong>'+t.label+'</strong><div class="dim small">'+t.desc+"</div></div>"
+     +'<button class="switch'+(on?" on":"")+'" role="switch" aria-checked="'+on+'" aria-label="'+t.label+' 포함" onclick="toggleResumeSection(\''+t.key+'\')"></button></div>';
+   }).join("")
+  +"</div>"
+  +'<div><div class="resume-paper" id="resume-paper">'+resumePaperHtml()+"</div>"
+  +'<div class="row mt16 no-print"><button class="btn primary" onclick="copyResume()">텍스트 전체 복사</button>'
+  +'<button class="btn green" onclick="downloadResume()">파일로 저장 (.txt)</button></div>'
+  +'<p class="dim small mt8">PDF가 필요하면 브라우저 인쇄에서 “PDF로 저장”을 고르세요. 이력서만 깔끔하게 인쇄되도록 맞춰 뒀어요.</p>'
+  +"</div></div></section>";
+
+ html+='<section class="no-print"><div class="card"><h3>내 기록 관리</h3>'
+  +'<p class="dim">기록은 이 브라우저에만 저장돼요. 기기를 바꾸기 전에 백업 파일을 내려받아 두세요.</p>'
+  +'<div class="row"><button class="btn ghost small-btn" onclick="exportData()">기록 백업 파일 내려받기</button>'
+  +'<label class="btn ghost small-btn" style="cursor:pointer">백업 파일 가져오기<input type="file" accept="application/json" class="sr-only" style="position:absolute;width:1px;height:1px;opacity:0" onchange="importData(this)"></label>'
+  +'<span class="spacer"></span><button class="btn ghost small-btn" style="color:#b3261e" onclick="confirmReset()">모든 기록 지우기</button></div>'
+  +"</div></section>";
+
+ return html+footerHtml();
+}
+function resumePaperHtml(){
+ var r=S.resume,t=r.toggles;
+ var html="<h2>"+esc(r.name.trim()||"이름을 입력해 주세요")+"</h2>";
+ if(t.intro&&r.intro.trim()) html+='<p style="font-size:18px;margin:8px 0 0">'+esc(r.intro.trim())+"</p>";
+ if(t.contact){
+  var contact=[r.phone.trim(),r.email.trim()].filter(Boolean).join(" · ");
+  if(contact) html+='<p class="dim" style="margin:6px 0 0">'+esc(contact)+"</p>";
+ }
+ if(t.tags&&S.experience.tags.length){
+  html+="<h4>핵심 역량</h4><div class=\"chips\">"+S.experience.tags.map(function(x){return '<span class="tag green">'+esc(x)+"</span>";}).join("")+"</div>";
+ }
+ if(t.sentences){
+  var sents=confirmedSentences();
+  html+="<h4>경험 요약</h4>"+(sents.length
+   ? "<ul>"+sents.map(function(s){return "<li>"+esc(s)+"</li>";}).join("")+"</ul>"
+   : '<p class="dim">역량 결과 화면에서 문장을 사실 확인하면 여기에 들어갑니다.</p>');
+ }
+ if(t.trials){
+  var done=TRIAL_JOBS.filter(function(j){return S.trials[j.id]&&S.trials[j.id].status==="completed";});
+  html+="<h4>직무 체험 이력</h4>"+(done.length
+   ? "<ul>"+done.map(function(j){
+       var tr=S.trials[j.id];
+       return "<li>"+esc(j.title)+" 미니 체험 완료 ("+esc(j.taskTitle)+")"+(tr.interest?" · 흥미도 "+tr.interest+"/5":"")+"</li>";
+      }).join("")+"</ul>"
+   : '<p class="dim">직무 체험을 완료하면 여기에 기록됩니다.</p>');
+ }
+ if(S.profile.done){
+  html+="<h4>희망 근무 형태</h4><p style=\"margin:0\">"+esc(S.profile.workTypes.length?S.profile.workTypes.join(", "):"탐색 중")+"</p>";
+ }
+ return html;
+}
+function refreshResumePaper(){
+ var el=document.getElementById("resume-paper");
+ if(el) el.innerHTML=resumePaperHtml();
+}
+function updateResume(key,value){
+ S.resume[key]=value; save(); refreshResumePaper();
+}
+function toggleResumeSection(key){
+ S.resume.toggles[key]=!S.resume.toggles[key];
+ save(); render();
+}
+function copyResume(){
+ var text=resumeText();
+ function done(){ autoComplete(["m-resume"]); toast("이력서 텍스트를 복사했어요."); }
+ if(navigator.clipboard&&navigator.clipboard.writeText){
+  navigator.clipboard.writeText(text).then(done,function(){ fallbackCopy(text); done(); });
+ }else{ fallbackCopy(text); done(); }
+}
+function fallbackCopy(text){
+ var ta=document.createElement("textarea");
+ ta.value=text; ta.style.position="fixed"; ta.style.opacity="0";
+ document.body.appendChild(ta); ta.select();
+ try{ document.execCommand("copy"); }catch(e){}
+ document.body.removeChild(ta);
+}
+function downloadText(filename,text,mime){
+ var blob=new Blob([text],{type:mime||"text/plain;charset=utf-8"});
+ var url=URL.createObjectURL(blob);
+ var a=document.createElement("a");
+ a.href=url; a.download=filename;
+ document.body.appendChild(a); a.click();
+ document.body.removeChild(a);
+ setTimeout(function(){URL.revokeObjectURL(url);},1000);
+}
+function downloadResume(){
+ downloadText("다시-나의-일-간이이력서.txt",resumeText());
+ autoComplete(["m-resume"]);
+ toast("이력서 파일을 저장했어요.");
+}
+function exportData(){
+ downloadText("다시-나의-일-기록백업.json",JSON.stringify(S,null,2),"application/json");
+ toast("기록 백업 파일을 내려받았어요.");
+}
+function importData(input){
+ var file=input.files&&input.files[0];
+ if(!file) return;
+ var reader=new FileReader();
+ reader.onload=function(){
+  try{
+   var parsed=JSON.parse(String(reader.result));
+   var base=defaultState();
+   for(var k in base){ if(parsed[k]!==undefined) base[k]=parsed[k]; }
+   S=base; save();
+   toast("백업 기록을 가져왔어요.");
+   render();
+  }catch(e){ toast("백업 파일을 읽지 못했어요. 파일이 맞는지 확인해 주세요."); }
+ };
+ reader.readAsText(file);
+}
+function confirmReset(){
+ openModal("<h3>모든 기록을 지울까요?</h3><p class=\"dim\">프로필, 역량 결과, 체험 기록, 도전과 트래커가 이 브라우저에서 모두 사라져요. 되돌릴 수 없으니 필요하면 먼저 백업 파일을 내려받아 두세요.</p>"
+  +'<div class="row mt24"><button class="btn ghost" onclick="closeModal()">취소</button><span class="spacer"></span>'
+  +'<button class="btn primary" style="background:#b3261e" onclick="resetAll()">모두 지우기</button></div>');
+}
+function resetAll(){
+ S=defaultState(); save(); closeModal();
+ toast("기록을 모두 지웠어요. 처음부터 다시 시작할 수 있어요.");
+ go("home");
+}
+
+/* ---------- FR-06 채용·교육 공식 링크와 트래커 ---------- */
+function viewJobs(){
+ var tab=view.jobsTab;
+ var html='<section style="margin-top:36px"><p class="kicker" style="margin:0">공식 사이트 연계</p>'
+  +"<h1 style=\"font-size:clamp(30px,5vw,42px)\">채용·교육</h1>"
+  +'<p class="lead mt16">공고는 매일 바뀌어서 가짜 공고를 만들지 않아요. 공식 사이트 검색으로 안내하고, 살펴본 항목은 트래커에 기록해 지원·수강 상태를 이어서 관리합니다.</p></section>';
+ html+=surveyHtml();
+ html+='<section><div class="seg" role="tablist">'
+  +'<button class="'+(tab==="job"?"on":"")+'" onclick="go(\'jobs\',{jobsTab:\'job\'})">채용 공고</button>'
+  +'<button class="'+(tab==="edu"?"on":"")+'" onclick="go(\'jobs\',{jobsTab:\'edu\'})">교육·지원사업</button>'
+  +'<button class="'+(tab==="tracking"?"on":"")+'" onclick="go(\'jobs\',{jobsTab:\'tracking\'})">내 지원·수강 관리'+(S.tracking.length?" ("+S.tracking.length+")":"")+"</button>"
+  +"</div>";
+
+ if(tab==="tracking"){
+  html+=trackingHtml();
+ }else{
+  var rec=S.experience.recommendedJob;
+  var filters=[
+   {id:"all",label:"전체"},
+   {id:"recommended",label:"탐색 제안 직무"},
+   {id:"flexible",label:"재택·유연근무"},
+   {id:"parttime",label:"시간제"},
+   {id:"entry",label:"경력무관"},
+   {id:"bookmarked",label:"북마크만"}
+  ];
+  html+='<div class="chips mt16">'+filters.map(function(f){
+    return '<button class="chip'+(view.jobsFilter===f.id?" on":"")+'" aria-pressed="'+(view.jobsFilter===f.id)+'" onclick="view.jobsFilter=\''+f.id+'\';render()">'+f.label+"</button>";
+   }).join("")+"</div>";
+  var list=OPPORTUNITIES.filter(function(o){return o.type===tab;}).filter(function(o){
+   switch(view.jobsFilter){
+    case "recommended": return rec&&(o.category===rec||o.category==="all");
+    case "flexible": return o.tags.indexOf("재택·유연근무")>=0;
+    case "parttime": return o.tags.indexOf("시간제")>=0;
+    case "entry": return o.tags.indexOf("경력무관")>=0;
+    case "bookmarked": return S.bookmarks.indexOf(o.id)>=0;
+    default: return true;
+   }
+  });
+  if(!list.length){
+   html+='<div class="card mt24" style="text-align:center;padding:36px 24px"><h3>이 조건에 맞는 안내가 없어요</h3>'
+    +'<p class="dim">'+(view.jobsFilter==="bookmarked"?"아직 북마크한 안내가 없어요. 관심 있는 안내에 북마크를 눌러 보세요.":"다른 필터를 골라 보세요.")+"</p></div>";
+  }else{
+   html+='<div class="grid2 mt24">'+list.map(function(o){return opportunityCard(o,rec);}).join("")+"</div>";
+  }
+  html+='<p class="dim small mt24">위 항목은 개별 공고가 아니라 공식 사이트 검색 안내예요. 근무 조건·자격·마감일은 개별 공고와 과정 안내에서 확인해 주세요.</p>';
+ }
+ html+="</section>";
+ return html+footerHtml();
+}
+function opportunityCard(o,rec){
+ var bookmarked=S.bookmarks.indexOf(o.id)>=0;
+ var tracked=S.tracking.filter(function(t){return t.oppId===o.id;})[0];
+ var matchBadge=(rec&&o.category===rec)?'<span class="badge done">탐색 제안 ‘'+esc(jobTitle(rec))+"’ 직무와 일치</span>":"";
+ return '<article class="card" style="display:flex;flex-direction:column">'
+  +'<div class="row"><span class="badge">'+esc(o.org)+"</span>"+matchBadge+"</div>"
+  +'<h3 class="mt16">'+esc(o.title)+'</h3><p class="dim" style="flex:1">'+esc(o.summary)+"</p>"
+  +'<p class="small" style="background:var(--green-soft);border-radius:14px;padding:12px 14px"><strong>이렇게 찾으세요.</strong> '+esc(o.how)+"</p>"
+  +'<div class="chips">'+o.tags.map(function(t){return '<span class="tag green">'+esc(t)+"</span>";}).join("")+"</div>"
+  +'<p class="dim small mt16" style="margin-bottom:0">공식 링크 확인일 '+esc(o.checkedAt)+(tracked?" · 트래커 상태: "+esc(statusLabel(tracked.status,o.type)):"")+"</p>"
+  +'<div class="row mt16"><button class="btn '+(bookmarked?"green":"ghost")+' small-btn" aria-pressed="'+bookmarked+'" onclick="toggleBookmark(\''+o.id+'\')">'
+  +icon("bookmark")+(bookmarked?" 북마크됨":" 북마크")+"</button>"
+  +'<span class="spacer"></span>'
+  +'<a class="btn primary small-btn" href="'+esc(o.url)+'" target="_blank" rel="noopener noreferrer" onclick="openOpportunity(\''+o.id+'\')">원본 보러가기 '+icon("external")+"</a></div></article>";
+}
+function toggleBookmark(id){
+ var i=S.bookmarks.indexOf(id);
+ if(i>=0){ S.bookmarks.splice(i,1); toast("북마크를 해제했어요."); }
+ else{
+  S.bookmarks.push(id);
+  ensureTracking(id,"bookmarked");
+  toast("북마크했어요. 내 지원·수강 관리에서 볼 수 있어요.");
+  save(); autoComplete(["m-bookmark"]); render(); return;
+ }
+ save(); render();
+}
+function ensureTracking(id,status){
+ var t=S.tracking.filter(function(x){return x.oppId===id;})[0];
+ if(!t){
+  t={oppId:id,status:status,note:"",firstClickedAt:null,surveyResult:null,mismatchReason:null,surveyNextAt:null,updatedAt:new Date().toISOString()};
+  S.tracking.push(t);
+ }
+ return t;
+}
+function openOpportunity(id){
+ var t=ensureTracking(id,"clicked");
+ if(t.status==="bookmarked"||!t.firstClickedAt){
+  t.status="clicked";
+  if(!t.firstClickedAt) t.firstClickedAt=new Date().toISOString();
+ }
+ t.updatedAt=new Date().toISOString();
+ save();
+ autoComplete(["m-search","m-edu"]);
+ toast("트래커에 ‘링크 확인’으로 기록했어요. 3일 뒤 진행 상황을 여쭤볼게요.");
+ setTimeout(render,300);
+}
+function trackingHtml(){
+ if(!S.tracking.length){
+  return '<div class="card mt24" style="text-align:center;padding:36px 24px"><h3>아직 기록된 지원·수강이 없어요</h3>'
+   +'<p class="dim">채용·교육 안내에서 북마크를 누르거나 원본을 열어 보면 여기에 자동으로 기록돼요.</p>'
+   +'<button class="btn primary mt16" onclick="go(\'jobs\',{jobsTab:\'job\'})">채용 안내 보러 가기</button></div>';
+ }
+ var html='<p class="dim mt16">상태를 한 번 눌러 바꾸고, 메모를 남겨 두세요. 링크 확인 상태가 3일 지나면 진행 상황을 여쭤봐요.</p>'
+  +'<div style="display:grid;gap:14px" class="mt16">';
+ html+=S.tracking.map(function(t){
+  var o=OPPORTUNITIES.filter(function(x){return x.id===t.oppId;})[0];
+  if(!o) return "";
+  var clickedInfo=t.firstClickedAt?("링크 확인 "+t.firstClickedAt.slice(0,10)):"아직 원본을 열지 않았어요";
+  return '<div class="card"><div class="row"><span class="badge">'+esc(o.org)+'</span>'
+   +'<span class="badge '+(t.status==="completed"?"done":t.status==="dismissed"?"gray":"")+'">'+esc(statusLabel(t.status,o.type))+"</span>"
+   +'<span class="spacer"></span><span class="dim small">'+clickedInfo+"</span></div>"
+   +'<h3 class="mt8">'+esc(o.title)+"</h3>"
+   +(t.mismatchReason?'<p class="dim small" style="margin:4px 0 0">조건이 안 맞았던 이유: '+esc(t.mismatchReason)+"</p>":"")
+   +'<div class="row mt16"><label style="font-weight:800" for="status-'+o.id+'">상태</label>'
+   +'<select id="status-'+o.id+'" style="border:1.5px solid var(--border);border-radius:999px;background:var(--surface2);padding:10px 16px;min-height:48px;font-weight:700" onchange="updateTrackingStatus(\''+o.id+'\',this.value)">'
+   +TRACKING_STATUSES.map(function(st){
+     return '<option value="'+st+'"'+(t.status===st?" selected":"")+">"+esc(statusLabel(st,o.type))+"</option>";
+    }).join("")
+   +"</select>"
+   +'<a class="btn ghost small-btn" href="'+esc(o.url)+'" target="_blank" rel="noopener noreferrer" onclick="openOpportunity(\''+o.id+'\')">원본 다시 열기 '+icon("external")+"</a>"
+   +'<span class="spacer"></span><button class="btn ghost small-btn" style="color:#b3261e" onclick="removeTracking(\''+o.id+'\')">기록 삭제</button></div>'
+   +'<div class="field mt16"><label for="note-'+o.id+'">한 줄 메모</label>'
+   +'<input type="text" id="note-'+o.id+'" maxlength="120" placeholder="예: 면접 예상 질문 정리 필요, 내일배움카드 신청 완료" value="'+esc(t.note)+'" onchange="updateTrackingNote(\''+o.id+'\',this.value)"></div>'
+   +"</div>";
+ }).join("");
+ html+="</div>";
+ return html;
+}
+function updateTrackingStatus(id,status){
+ var t=ensureTracking(id,status);
+ t.status=status;
+ if(status==="clicked"&&!t.firstClickedAt) t.firstClickedAt=new Date().toISOString();
+ t.updatedAt=new Date().toISOString();
+ save(); autoComplete(["m-tracker"]);
+ toast("상태를 ‘"+statusLabel(status,(OPPORTUNITIES.filter(function(o){return o.id===id;})[0]||{}).type||"job")+"’로 바꿨어요.");
+ render();
+}
+function updateTrackingNote(id,value){
+ var t=ensureTracking(id,"bookmarked");
+ t.note=value.slice(0,120);
+ t.updatedAt=new Date().toISOString();
+ save(); toast("메모를 저장했어요.");
+}
+function removeTracking(id){
+ S.tracking=S.tracking.filter(function(t){return t.oppId!==id;});
+ save(); toast("트래커 기록을 삭제했어요."); render();
+}
+
+/* ---------- 시작 ---------- */
+render();
+</script>
+</body>
+</html>
